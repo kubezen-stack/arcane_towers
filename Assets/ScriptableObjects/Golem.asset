@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca698233db63a40f2997fd64d3517740, type: 3}
+  m_Name: Golem
+  m_EditorClassIdentifier: Assembly-CSharp::UnitData
+  blueSprites:
+    idle:
+    - {fileID: 3641206842415056288, guid: 3829bf527d0cc4709948069de4121fa0, type: 3}
+    - {fileID: -5346422617274557279, guid: 3829bf527d0cc4709948069de4121fa0, type: 3}
+    - {fileID: -4050087436769753263, guid: 3829bf527d0cc4709948069de4121fa0, type: 3}
+    - {fileID: -6050510017157607022, guid: 3829bf527d0cc4709948069de4121fa0, type: 3}
+    - {fileID: -3526272731087257150, guid: 3829bf527d0cc4709948069de4121fa0, type: 3}
+    - {fileID: -106065556061340719, guid: 3829bf527d0cc4709948069de4121fa0, type: 3}
+    - {fileID: 6968488508171074597, guid: 3829bf527d0cc4709948069de4121fa0, type: 3}
+    - {fileID: 7786588115404116445, guid: 3829bf527d0cc4709948069de4121fa0, type: 3}
+    run:
+    - {fileID: 5175484822342644775, guid: 297296faf6b5044af9b7fd0b6a0bae36, type: 3}
+    - {fileID: 7145368577757440244, guid: 297296faf6b5044af9b7fd0b6a0bae36, type: 3}
+    - {fileID: 3668113545366278642, guid: 297296faf6b5044af9b7fd0b6a0bae36, type: 3}
+    - {fileID: 3560413011806008074, guid: 297296faf6b5044af9b7fd0b6a0bae36, type: 3}
+    - {fileID: -1852207923889470867, guid: 297296faf6b5044af9b7fd0b6a0bae36, type: 3}
+    - {fileID: -7984011152290138843, guid: 297296faf6b5044af9b7fd0b6a0bae36, type: 3}
+    - {fileID: -3132998592984035555, guid: 297296faf6b5044af9b7fd0b6a0bae36, type: 3}
+    - {fileID: -7381214906031234670, guid: 297296faf6b5044af9b7fd0b6a0bae36, type: 3}
+    - {fileID: 1852743690599055226, guid: 297296faf6b5044af9b7fd0b6a0bae36, type: 3}
+    - {fileID: 1893436096413615750, guid: 297296faf6b5044af9b7fd0b6a0bae36, type: 3}
+    attack:
+    - {fileID: -8202827640963373859, guid: b80919c200b6149fba639f2cee77c198, type: 3}
+    - {fileID: -4330141590107089047, guid: b80919c200b6149fba639f2cee77c198, type: 3}
+    - {fileID: 6822457042559368046, guid: b80919c200b6149fba639f2cee77c198, type: 3}
+    - {fileID: -8602315955426212433, guid: b80919c200b6149fba639f2cee77c198, type: 3}
+    - {fileID: 4710624981754144640, guid: b80919c200b6149fba639f2cee77c198, type: 3}
+    - {fileID: -8272546438946279230, guid: b80919c200b6149fba639f2cee77c198, type: 3}
+    - {fileID: -6098713876489134856, guid: b80919c200b6149fba639f2cee77c198, type: 3}
+    - {fileID: -3956282336900332924, guid: b80919c200b6149fba639f2cee77c198, type: 3}
+    - {fileID: 80159502047401904, guid: b80919c200b6149fba639f2cee77c198, type: 3}
+    - {fileID: 3400704551967492840, guid: b80919c200b6149fba639f2cee77c198, type: 3}
+    - {fileID: 1425954299726288318, guid: b80919c200b6149fba639f2cee77c198, type: 3}
+    - {fileID: 922787857792203877, guid: b80919c200b6149fba639f2cee77c198, type: 3}
+    - {fileID: 5178838270350208600, guid: b80919c200b6149fba639f2cee77c198, type: 3}
+    - {fileID: -4213399628179650151, guid: b80919c200b6149fba639f2cee77c198, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  redSprites:
+    idle:
+    - {fileID: 3641206842415056288, guid: 134a2a241b6204eacaebd925706533c8, type: 3}
+    - {fileID: -5346422617274557279, guid: 134a2a241b6204eacaebd925706533c8, type: 3}
+    - {fileID: -4050087436769753263, guid: 134a2a241b6204eacaebd925706533c8, type: 3}
+    - {fileID: -6050510017157607022, guid: 134a2a241b6204eacaebd925706533c8, type: 3}
+    - {fileID: -3526272731087257150, guid: 134a2a241b6204eacaebd925706533c8, type: 3}
+    - {fileID: -106065556061340719, guid: 134a2a241b6204eacaebd925706533c8, type: 3}
+    - {fileID: 6968488508171074597, guid: 134a2a241b6204eacaebd925706533c8, type: 3}
+    - {fileID: 7786588115404116445, guid: 134a2a241b6204eacaebd925706533c8, type: 3}
+    run:
+    - {fileID: 5175484822342644775, guid: 265e6e02de5704f77a824285026eba58, type: 3}
+    - {fileID: 7145368577757440244, guid: 265e6e02de5704f77a824285026eba58, type: 3}
+    - {fileID: 3668113545366278642, guid: 265e6e02de5704f77a824285026eba58, type: 3}
+    - {fileID: 3560413011806008074, guid: 265e6e02de5704f77a824285026eba58, type: 3}
+    - {fileID: -1852207923889470867, guid: 265e6e02de5704f77a824285026eba58, type: 3}
+    - {fileID: -7984011152290138843, guid: 265e6e02de5704f77a824285026eba58, type: 3}
+    - {fileID: -3132998592984035555, guid: 265e6e02de5704f77a824285026eba58, type: 3}
+    - {fileID: -7381214906031234670, guid: 265e6e02de5704f77a824285026eba58, type: 3}
+    - {fileID: 1852743690599055226, guid: 265e6e02de5704f77a824285026eba58, type: 3}
+    - {fileID: 1893436096413615750, guid: 265e6e02de5704f77a824285026eba58, type: 3}
+    attack:
+    - {fileID: -8202827640963373859, guid: b9f73d52ae3354b04844e633766bf1c3, type: 3}
+    - {fileID: -4330141590107089047, guid: b9f73d52ae3354b04844e633766bf1c3, type: 3}
+    - {fileID: 6822457042559368046, guid: b9f73d52ae3354b04844e633766bf1c3, type: 3}
+    - {fileID: -8602315955426212433, guid: b9f73d52ae3354b04844e633766bf1c3, type: 3}
+    - {fileID: 4710624981754144640, guid: b9f73d52ae3354b04844e633766bf1c3, type: 3}
+    - {fileID: -8272546438946279230, guid: b9f73d52ae3354b04844e633766bf1c3, type: 3}
+    - {fileID: -6098713876489134856, guid: b9f73d52ae3354b04844e633766bf1c3, type: 3}
+    - {fileID: -3956282336900332924, guid: b9f73d52ae3354b04844e633766bf1c3, type: 3}
+    - {fileID: 80159502047401904, guid: b9f73d52ae3354b04844e633766bf1c3, type: 3}
+    - {fileID: 3400704551967492840, guid: b9f73d52ae3354b04844e633766bf1c3, type: 3}
+    - {fileID: 1425954299726288318, guid: b9f73d52ae3354b04844e633766bf1c3, type: 3}
+    - {fileID: 922787857792203877, guid: b9f73d52ae3354b04844e633766bf1c3, type: 3}
+    - {fileID: 5178838270350208600, guid: b9f73d52ae3354b04844e633766bf1c3, type: 3}
+    - {fileID: -4213399628179650151, guid: b9f73d52ae3354b04844e633766bf1c3, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  projectileSprite: {fileID: 0}
+  attackSoundType: 2
+  explodesOnDeath: 1
+  deathExplosionRadius: 2
+  deathExplosionDamage: 120
+  deathExplosionBuildingMultiplier: 0.4
+  displayName: Golem
+  visualScale: 3
+  maxHealth: 1400
+  moveSpeed: 0.8
+  isFlying: 0
+  damage: 90
+  attackInterval: 1.5
+  attackRange: 0.7
+  detectionRadius: 3
+  canTarget: 4

@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca698233db63a40f2997fd64d3517740, type: 3}
+  m_Name: Archer
+  m_EditorClassIdentifier: Assembly-CSharp::UnitData
+  blueSprites:
+    idle:
+    - {fileID: 7257567913506708742, guid: a964deb846f7248d89e9823be9a1d1e7, type: 3}
+    - {fileID: -7989796299022447421, guid: a964deb846f7248d89e9823be9a1d1e7, type: 3}
+    - {fileID: 7725435616784934678, guid: a964deb846f7248d89e9823be9a1d1e7, type: 3}
+    - {fileID: -1293103732667120055, guid: a964deb846f7248d89e9823be9a1d1e7, type: 3}
+    - {fileID: 427913027731640163, guid: a964deb846f7248d89e9823be9a1d1e7, type: 3}
+    - {fileID: -9045297040117572726, guid: a964deb846f7248d89e9823be9a1d1e7, type: 3}
+    run:
+    - {fileID: 8882666270506729424, guid: 21419af5530834e329a309bdf626b034, type: 3}
+    - {fileID: 8418572898541717210, guid: 21419af5530834e329a309bdf626b034, type: 3}
+    - {fileID: 4917221495796577052, guid: 21419af5530834e329a309bdf626b034, type: 3}
+    - {fileID: 1313344751431586703, guid: 21419af5530834e329a309bdf626b034, type: 3}
+    attack:
+    - {fileID: -3522987849309635434, guid: 77b44f5b5397b4a929c9071561e6d9fa, type: 3}
+    - {fileID: 1796539565894229437, guid: 77b44f5b5397b4a929c9071561e6d9fa, type: 3}
+    - {fileID: -6164423668334797513, guid: 77b44f5b5397b4a929c9071561e6d9fa, type: 3}
+    - {fileID: 8855168420743222378, guid: 77b44f5b5397b4a929c9071561e6d9fa, type: 3}
+    - {fileID: 8284549177786691415, guid: 77b44f5b5397b4a929c9071561e6d9fa, type: 3}
+    - {fileID: -2689744893154487746, guid: 77b44f5b5397b4a929c9071561e6d9fa, type: 3}
+    - {fileID: 500622343033487627, guid: 77b44f5b5397b4a929c9071561e6d9fa, type: 3}
+    - {fileID: 7309834836266252465, guid: 77b44f5b5397b4a929c9071561e6d9fa, type: 3}
+    - {fileID: -3824891087949102326, guid: 77b44f5b5397b4a929c9071561e6d9fa, type: 3}
+    - {fileID: -7300129399355975757, guid: 77b44f5b5397b4a929c9071561e6d9fa, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  redSprites:
+    idle:
+    - {fileID: 7257567913506708742, guid: 899f6c6ac88b4488a95e7fd1dd62b08f, type: 3}
+    - {fileID: -7989796299022447421, guid: 899f6c6ac88b4488a95e7fd1dd62b08f, type: 3}
+    - {fileID: 7725435616784934678, guid: 899f6c6ac88b4488a95e7fd1dd62b08f, type: 3}
+    - {fileID: -1293103732667120055, guid: 899f6c6ac88b4488a95e7fd1dd62b08f, type: 3}
+    - {fileID: 427913027731640163, guid: 899f6c6ac88b4488a95e7fd1dd62b08f, type: 3}
+    - {fileID: -9045297040117572726, guid: 899f6c6ac88b4488a95e7fd1dd62b08f, type: 3}
+    run:
+    - {fileID: 8882666270506729424, guid: 3ed931fb4fe9443039d7af63b22407ca, type: 3}
+    - {fileID: 8418572898541717210, guid: 3ed931fb4fe9443039d7af63b22407ca, type: 3}
+    - {fileID: 4917221495796577052, guid: 3ed931fb4fe9443039d7af63b22407ca, type: 3}
+    - {fileID: 1313344751431586703, guid: 3ed931fb4fe9443039d7af63b22407ca, type: 3}
+    attack:
+    - {fileID: -3522987849309635434, guid: 337588a0ebcfd495ea0e264bcd0bb3e0, type: 3}
+    - {fileID: 1796539565894229437, guid: 337588a0ebcfd495ea0e264bcd0bb3e0, type: 3}
+    - {fileID: -6164423668334797513, guid: 337588a0ebcfd495ea0e264bcd0bb3e0, type: 3}
+    - {fileID: 8855168420743222378, guid: 337588a0ebcfd495ea0e264bcd0bb3e0, type: 3}
+    - {fileID: 8284549177786691415, guid: 337588a0ebcfd495ea0e264bcd0bb3e0, type: 3}
+    - {fileID: -2689744893154487746, guid: 337588a0ebcfd495ea0e264bcd0bb3e0, type: 3}
+    - {fileID: 500622343033487627, guid: 337588a0ebcfd495ea0e264bcd0bb3e0, type: 3}
+    - {fileID: 7309834836266252465, guid: 337588a0ebcfd495ea0e264bcd0bb3e0, type: 3}
+    - {fileID: -3824891087949102326, guid: 337588a0ebcfd495ea0e264bcd0bb3e0, type: 3}
+    - {fileID: -7300129399355975757, guid: 337588a0ebcfd495ea0e264bcd0bb3e0, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  projectileSprite: {fileID: -4346244404228752641, guid: 8b12228e707884236ab0494dbeacb329, type: 3}
+  attackSoundType: 0
+  displayName: Archer
+  visualScale: 0.7
+  maxHealth: 220
+  moveSpeed: 1.5
+  isFlying: 0
+  damage: 35
+  attackInterval: 0.8
+  attackRange: 3
+  detectionRadius: 4
+  canTarget: -1

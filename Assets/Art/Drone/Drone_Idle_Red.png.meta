@@ -1,0 +1,2004 @@
+fileFormatVersion: 2
+guid: 5abba4febbd3b40e6abeb67c18839442
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -695306713005872779
+    second: Drone_Idle_Red_0
+  - first:
+      213: 6304825045179546706
+    second: Drone_Idle_Red_1
+  - first:
+      213: 1331590424497945334
+    second: Drone_Idle_Red_2
+  - first:
+      213: 9154888631975266998
+    second: Drone_Idle_Red_3
+  - first:
+      213: -2027995633188227625
+    second: Drone_Idle_Red_4
+  - first:
+      213: 2388170964184467968
+    second: Drone_Idle_Red_5
+  - first:
+      213: -1511832594279345504
+    second: Drone_Idle_Red_6
+  - first:
+      213: -8038958367922497991
+    second: Drone_Idle_Red_7
+  - first:
+      213: 8887172932222764773
+    second: Drone_Idle_Red_8
+  - first:
+      213: 2254877031871590975
+    second: Drone_Idle_Red_9
+  - first:
+      213: -109020381067399327
+    second: Drone_Idle_Red_10
+  - first:
+      213: 8034000080810363116
+    second: Drone_Idle_Red_11
+  - first:
+      213: -2243978829048452930
+    second: Drone_Idle_Red_12
+  - first:
+      213: -8658135563483503246
+    second: Drone_Idle_Red_13
+  - first:
+      213: 2485124012285635318
+    second: Drone_Idle_Red_14
+  - first:
+      213: -9028594521845584458
+    second: Drone_Idle_Red_15
+  - first:
+      213: -1239000441524608768
+    second: Drone_Idle_Red_16
+  - first:
+      213: 3665103975055953549
+    second: Drone_Idle_Red_17
+  - first:
+      213: 3224694035210906732
+    second: Drone_Idle_Red_18
+  - first:
+      213: 2824894020301683791
+    second: Drone_Idle_Red_19
+  - first:
+      213: 417015138461966951
+    second: Drone_Idle_Red_20
+  - first:
+      213: 8370092927319267060
+    second: Drone_Idle_Red_21
+  - first:
+      213: 9084931290813118977
+    second: Drone_Idle_Red_22
+  - first:
+      213: -1083516982857507327
+    second: Drone_Idle_Red_23
+  - first:
+      213: -752142528686682960
+    second: Drone_Idle_Red_24
+  - first:
+      213: -6934692133331797996
+    second: Drone_Idle_Red_25
+  - first:
+      213: 8651870884430643969
+    second: Drone_Idle_Red_26
+  - first:
+      213: 7975623967705429774
+    second: Drone_Idle_Red_27
+  - first:
+      213: -7256111045849347852
+    second: Drone_Idle_Red_28
+  - first:
+      213: 4587319584396466767
+    second: Drone_Idle_Red_29
+  - first:
+      213: 6266232094465085290
+    second: Drone_Idle_Red_30
+  - first:
+      213: -6391550880878208426
+    second: Drone_Idle_Red_31
+  - first:
+      213: -8960190756777145492
+    second: Drone_Idle_Red_32
+  - first:
+      213: 354297257233600970
+    second: Drone_Idle_Red_33
+  - first:
+      213: -2598198087855734421
+    second: Drone_Idle_Red_34
+  - first:
+      213: 6967652028953416279
+    second: Drone_Idle_Red_35
+  - first:
+      213: 2643460017163680173
+    second: Drone_Idle_Red_36
+  - first:
+      213: 4632691727120014139
+    second: Drone_Idle_Red_37
+  - first:
+      213: 1609000180562996012
+    second: Drone_Idle_Red_38
+  - first:
+      213: -34433401289338927
+    second: Drone_Idle_Red_39
+  - first:
+      213: 5647749651412002251
+    second: Drone_Idle_Red_40
+  - first:
+      213: -5745103543309318767
+    second: Drone_Idle_Red_41
+  - first:
+      213: -7814692437878109206
+    second: Drone_Idle_Red_42
+  - first:
+      213: -5110302431714975693
+    second: Drone_Idle_Red_43
+  - first:
+      213: -5757771640240665251
+    second: Drone_Idle_Red_44
+  - first:
+      213: -3185538314119510102
+    second: Drone_Idle_Red_45
+  - first:
+      213: -4596043723478894767
+    second: Drone_Idle_Red_46
+  - first:
+      213: 2931669835488765494
+    second: Drone_Idle_Red_47
+  - first:
+      213: 5334464414766856235
+    second: Drone_Idle_Red_48
+  - first:
+      213: 32704736372076572
+    second: Drone_Idle_Red_49
+  - first:
+      213: -6582662682384887578
+    second: Drone_Idle_Red_50
+  - first:
+      213: 4998851264586859151
+    second: Drone_Idle_Red_51
+  - first:
+      213: 6866133922646698953
+    second: Drone_Idle_Red_52
+  - first:
+      213: -3941205588817801708
+    second: Drone_Idle_Red_53
+  - first:
+      213: -1311538346928607799
+    second: Drone_Idle_Red_54
+  - first:
+      213: 9061017809928840332
+    second: Drone_Idle_Red_55
+  - first:
+      213: 2816803961026093000
+    second: Drone_Idle_Red_56
+  - first:
+      213: -8992955779395479945
+    second: Drone_Idle_Red_57
+  - first:
+      213: -8348883615969327410
+    second: Drone_Idle_Red_58
+  - first:
+      213: -1270670900743281695
+    second: Drone_Idle_Red_59
+  - first:
+      213: 22742767124278334
+    second: Drone_Idle_Red_60
+  - first:
+      213: -8309879761192363672
+    second: Drone_Idle_Red_61
+  - first:
+      213: 8569530310317648764
+    second: Drone_Idle_Red_62
+  - first:
+      213: -8428501845843901868
+    second: Drone_Idle_Red_63
+  - first:
+      213: 3989564201220522517
+    second: Drone_Idle_Red_64
+  - first:
+      213: -4420258218948768770
+    second: Drone_Idle_Red_65
+  - first:
+      213: -6233221428137736045
+    second: Drone_Idle_Red_66
+  - first:
+      213: -1117640399914955420
+    second: Drone_Idle_Red_67
+  - first:
+      213: -2760133488447224079
+    second: Drone_Idle_Red_68
+  - first:
+      213: 472005396027154212
+    second: Drone_Idle_Red_69
+  - first:
+      213: 5181807372009347534
+    second: Drone_Idle_Red_70
+  - first:
+      213: 6466901115706578039
+    second: Drone_Idle_Red_71
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Drone_Idle_Red_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 503
+        width: 76
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57927597a36c956f0800000000000000
+      internalID: -695306713005872779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_1
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 503
+        width: 78
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25cb9e469fc3f7750800000000000000
+      internalID: 6304825045179546706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_2
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 502
+        width: 80
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6faf28e9f62ca7210800000000000000
+      internalID: 1331590424497945334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_3
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 501
+        width: 81
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bac523c4b2bc0f70800000000000000
+      internalID: 9154888631975266998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_4
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 500
+        width: 76
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d5b5c567bc1bd3e0800000000000000
+      internalID: -2027995633188227625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_5
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 501
+        width: 76
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a0e1fb6dc742120800000000000000
+      internalID: 2388170964184467968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_6
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 502
+        width: 76
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a25f1af344e40be0800000000000000
+      internalID: -1511832594279345504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_7
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 503
+        width: 140
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93653d3e4f1ef6090800000000000000
+      internalID: -8038958367922497991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_8
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 518
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e6ca9212b4955b70800000000000000
+      internalID: 8887172932222764773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_9
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 385
+        width: 311
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f32b4e0b6beea4f10800000000000000
+      internalID: 2254877031871590975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_10
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 480
+        width: 84
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f23318a8eac7ef0800000000000000
+      internalID: -109020381067399327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_11
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 514
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8492ee1808e7f60800000000000000
+      internalID: 8034000080810363116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_12
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 514
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb8e113e429cbd0e0800000000000000
+      internalID: -2243978829048452930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_13
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 407
+        width: 76
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 275a369e39f18d780800000000000000
+      internalID: -8658135563483503246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_14
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 407
+        width: 76
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa24175f1fec7220800000000000000
+      internalID: 2485124012285635318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_15
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 405
+        width: 76
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bd2b503e1df3b280800000000000000
+      internalID: -9028594521845584458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_16
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 403
+        width: 74
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 001af56b9af2ecee0800000000000000
+      internalID: -1239000441524608768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_17
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 401
+        width: 74
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e051295a01dd230800000000000000
+      internalID: 3665103975055953549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_18
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 395
+        width: 74
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c211ec32a60cc20800000000000000
+      internalID: 3224694035210906732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_19
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 385
+        width: 74
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4cf430052a043720800000000000000
+      internalID: 2824894020301683791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_20
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 383
+        width: 74
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7626cf91f0989c500800000000000000
+      internalID: 417015138461966951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_21
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 383
+        width: 74
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6dfd5bb2b882470800000000000000
+      internalID: 8370092927319267060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_22
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 385
+        width: 74
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10a3fbdffd8241e70800000000000000
+      internalID: 9084931290813118977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_23
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 384
+        width: 74
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10edca87b0396f0f0800000000000000
+      internalID: -1083516982857507327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_24
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 394
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc8a2dea5adf85f0800000000000000
+      internalID: -752142528686682960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_25
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 395
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 418ff0e0f3603cf90800000000000000
+      internalID: -6934692133331797996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_26
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 394
+        width: 50
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1038805dabe911870800000000000000
+      internalID: 8651870884430643969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_27
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 311
+        width: 76
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e077c21fdbb1fae60800000000000000
+      internalID: 7975623967705429774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_28
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 308
+        width: 74
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f88c55c27d1d4b90800000000000000
+      internalID: -7256111045849347852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_29
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 306
+        width: 74
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ad42b7bde69af30800000000000000
+      internalID: 4587319584396466767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_30
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 308
+        width: 74
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f4eb6d3e026f650800000000000000
+      internalID: 6266232094465085290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_31
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 308
+        width: 30
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a5b657656ac47a0800000000000000
+      internalID: -6391550880878208426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_32
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 313
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b4f86daf107a380800000000000000
+      internalID: -8960190756777145492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_33
+      rect:
+        serializedVersion: 2
+        x: 1495
+        y: 313
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac1dd427a77bae400800000000000000
+      internalID: 354297257233600970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_34
+      rect:
+        serializedVersion: 2
+        x: 1509
+        y: 313
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61824dda9851fbd0800000000000000
+      internalID: -2598198087855734421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_35
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 215
+        width: 76
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7525c48aa9212b060800000000000000
+      internalID: 6967652028953416279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_36
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 216
+        width: 76
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da93df441e47fa420800000000000000
+      internalID: 2643460017163680173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_37
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 214
+        width: 76
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3b11eca490aa4040800000000000000
+      internalID: 4632691727120014139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_38
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 212
+        width: 76
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b2ffda321545610800000000000000
+      internalID: 1609000180562996012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_39
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 215
+        width: 76
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df8db3010ba58ff0800000000000000
+      internalID: -34433401289338927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_40
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 244
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5afb88266d06e40800000000000000
+      internalID: 5647749651412002251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_41
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 244
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195c53724ca4540b0800000000000000
+      internalID: -5745103543309318767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_42
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 245
+        width: 6
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb085bb1a2ac8390800000000000000
+      internalID: -7814692437878109206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_43
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 243
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33060de830f8419b0800000000000000
+      internalID: -5110302431714975693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_44
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 239
+        width: 12
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5d03adf2394810b0800000000000000
+      internalID: -5757771640240665251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_45
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 240
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa78280f7c1bac3d0800000000000000
+      internalID: -3185538314119510102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_46
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 245
+        width: 7
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15770e995929730c0800000000000000
+      internalID: -4596043723478894767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_47
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 237
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6362907ce226fa820800000000000000
+      internalID: 2931669835488765494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_48
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 239
+        width: 14
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b28f32d3f13d70a40800000000000000
+      internalID: 5334464414766856235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_49
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 201
+        width: 68
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c103ee1d8c0347000800000000000000
+      internalID: 32704736372076572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_50
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 205
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e09a34ba2fa5a4a0800000000000000
+      internalID: -6582662682384887578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_51
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 205
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8246b67dbc7f5540800000000000000
+      internalID: 4998851264586859151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_52
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 205
+        width: 17
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cbad9f9c68694f50800000000000000
+      internalID: 6866133922646698953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_53
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 119
+        width: 76
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e0bbbf5660e49c0800000000000000
+      internalID: -3941205588817801708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_54
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 120
+        width: 76
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd640282da7ccde0800000000000000
+      internalID: -1311538346928607799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_55
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 121
+        width: 76
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c84eb48d0b33fbd70800000000000000
+      internalID: 9061017809928840332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_56
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 122
+        width: 76
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf9fda474c471720800000000000000
+      internalID: 2816803961026093000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_57
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 121
+        width: 76
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77616588d5a923380800000000000000
+      internalID: -8992955779395479945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_58
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 120
+        width: 76
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec6c117e59ec22c80800000000000000
+      internalID: -8348883615969327410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_59
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 120
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e365ce4c8bad5ee0800000000000000
+      internalID: -1270670900743281695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_60
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 121
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ce6ab1d6cc05000800000000000000
+      internalID: 22742767124278334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_61
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 122
+        width: 6
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 869dbe382606dac80800000000000000
+      internalID: -8309879761192363672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_62
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 121
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b2d66f9661de670800000000000000
+      internalID: 8569530310317648764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_63
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 23
+        width: 76
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45200c13a32f70b80800000000000000
+      internalID: -8428501845843901868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_64
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 22
+        width: 76
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5124d5ed087cd5730800000000000000
+      internalID: 3989564201220522517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_65
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 19
+        width: 74
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efbce04c19618a2c0800000000000000
+      internalID: -4420258218948768770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_66
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 17
+        width: 74
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3984f79d2262f79a0800000000000000
+      internalID: -6233221428137736045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_67
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 21
+        width: 76
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46d81705af75d70f0800000000000000
+      internalID: -1117640399914955420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_68
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 32
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f68170573902b9d0800000000000000
+      internalID: -2760133488447224079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_69
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 33
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f144a2866ec8600800000000000000
+      internalID: 472005396027154212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_70
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 20
+        width: 22
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec91e17b95a79e740800000000000000
+      internalID: 5181807372009347534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Idle_Red_71
+      rect:
+        serializedVersion: 2
+        x: 1509
+        y: 33
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77494473d4c0fb950800000000000000
+      internalID: 6466901115706578039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Drone_Idle_Red_0: -695306713005872779
+      Drone_Idle_Red_1: 6304825045179546706
+      Drone_Idle_Red_10: -109020381067399327
+      Drone_Idle_Red_11: 8034000080810363116
+      Drone_Idle_Red_12: -2243978829048452930
+      Drone_Idle_Red_13: -8658135563483503246
+      Drone_Idle_Red_14: 2485124012285635318
+      Drone_Idle_Red_15: -9028594521845584458
+      Drone_Idle_Red_16: -1239000441524608768
+      Drone_Idle_Red_17: 3665103975055953549
+      Drone_Idle_Red_18: 3224694035210906732
+      Drone_Idle_Red_19: 2824894020301683791
+      Drone_Idle_Red_2: 1331590424497945334
+      Drone_Idle_Red_20: 417015138461966951
+      Drone_Idle_Red_21: 8370092927319267060
+      Drone_Idle_Red_22: 9084931290813118977
+      Drone_Idle_Red_23: -1083516982857507327
+      Drone_Idle_Red_24: -752142528686682960
+      Drone_Idle_Red_25: -6934692133331797996
+      Drone_Idle_Red_26: 8651870884430643969
+      Drone_Idle_Red_27: 7975623967705429774
+      Drone_Idle_Red_28: -7256111045849347852
+      Drone_Idle_Red_29: 4587319584396466767
+      Drone_Idle_Red_3: 9154888631975266998
+      Drone_Idle_Red_30: 6266232094465085290
+      Drone_Idle_Red_31: -6391550880878208426
+      Drone_Idle_Red_32: -8960190756777145492
+      Drone_Idle_Red_33: 354297257233600970
+      Drone_Idle_Red_34: -2598198087855734421
+      Drone_Idle_Red_35: 6967652028953416279
+      Drone_Idle_Red_36: 2643460017163680173
+      Drone_Idle_Red_37: 4632691727120014139
+      Drone_Idle_Red_38: 1609000180562996012
+      Drone_Idle_Red_39: -34433401289338927
+      Drone_Idle_Red_4: -2027995633188227625
+      Drone_Idle_Red_40: 5647749651412002251
+      Drone_Idle_Red_41: -5745103543309318767
+      Drone_Idle_Red_42: -7814692437878109206
+      Drone_Idle_Red_43: -5110302431714975693
+      Drone_Idle_Red_44: -5757771640240665251
+      Drone_Idle_Red_45: -3185538314119510102
+      Drone_Idle_Red_46: -4596043723478894767
+      Drone_Idle_Red_47: 2931669835488765494
+      Drone_Idle_Red_48: 5334464414766856235
+      Drone_Idle_Red_49: 32704736372076572
+      Drone_Idle_Red_5: 2388170964184467968
+      Drone_Idle_Red_50: -6582662682384887578
+      Drone_Idle_Red_51: 4998851264586859151
+      Drone_Idle_Red_52: 6866133922646698953
+      Drone_Idle_Red_53: -3941205588817801708
+      Drone_Idle_Red_54: -1311538346928607799
+      Drone_Idle_Red_55: 9061017809928840332
+      Drone_Idle_Red_56: 2816803961026093000
+      Drone_Idle_Red_57: -8992955779395479945
+      Drone_Idle_Red_58: -8348883615969327410
+      Drone_Idle_Red_59: -1270670900743281695
+      Drone_Idle_Red_6: -1511832594279345504
+      Drone_Idle_Red_60: 22742767124278334
+      Drone_Idle_Red_61: -8309879761192363672
+      Drone_Idle_Red_62: 8569530310317648764
+      Drone_Idle_Red_63: -8428501845843901868
+      Drone_Idle_Red_64: 3989564201220522517
+      Drone_Idle_Red_65: -4420258218948768770
+      Drone_Idle_Red_66: -6233221428137736045
+      Drone_Idle_Red_67: -1117640399914955420
+      Drone_Idle_Red_68: -2760133488447224079
+      Drone_Idle_Red_69: 472005396027154212
+      Drone_Idle_Red_7: -8038958367922497991
+      Drone_Idle_Red_70: 5181807372009347534
+      Drone_Idle_Red_71: 6466901115706578039
+      Drone_Idle_Red_8: 8887172932222764773
+      Drone_Idle_Red_9: 2254877031871590975
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca698233db63a40f2997fd64d3517740, type: 3}
+  m_Name: Drone
+  m_EditorClassIdentifier: Assembly-CSharp::UnitData
+  blueSprites:
+    idle:
+    - {fileID: -892553541496876646, guid: a630fd3be77724f75af8dae62f5f8933, type: 3}
+    - {fileID: -2759725357924433987, guid: a630fd3be77724f75af8dae62f5f8933, type: 3}
+    - {fileID: -7240994763077750993, guid: a630fd3be77724f75af8dae62f5f8933, type: 3}
+    - {fileID: 1070161113442637539, guid: a630fd3be77724f75af8dae62f5f8933, type: 3}
+    - {fileID: 1068856987965568386, guid: a630fd3be77724f75af8dae62f5f8933, type: 3}
+    - {fileID: 5367060505048210804, guid: a630fd3be77724f75af8dae62f5f8933, type: 3}
+    run:
+    - {fileID: 2490493413958876353, guid: a630fd3be77724f75af8dae62f5f8933, type: 3}
+    - {fileID: -8589647049333862887, guid: a630fd3be77724f75af8dae62f5f8933, type: 3}
+    - {fileID: -1884158717524878179, guid: a630fd3be77724f75af8dae62f5f8933, type: 3}
+    - {fileID: 2890951076529711664, guid: a630fd3be77724f75af8dae62f5f8933, type: 3}
+    - {fileID: -8060442752711454409, guid: a630fd3be77724f75af8dae62f5f8933, type: 3}
+    attack:
+    - {fileID: 4112356383579328530, guid: a630fd3be77724f75af8dae62f5f8933, type: 3}
+    - {fileID: -9122016740902801177, guid: a630fd3be77724f75af8dae62f5f8933, type: 3}
+    - {fileID: -7695309289240506667, guid: a630fd3be77724f75af8dae62f5f8933, type: 3}
+    - {fileID: -3223525642366603235, guid: a630fd3be77724f75af8dae62f5f8933, type: 3}
+    - {fileID: 1371902213157426602, guid: a630fd3be77724f75af8dae62f5f8933, type: 3}
+    - {fileID: 6925330608835871255, guid: a630fd3be77724f75af8dae62f5f8933, type: 3}
+    - {fileID: -8936346841901684153, guid: a630fd3be77724f75af8dae62f5f8933, type: 3}
+    - {fileID: 2326313104105906880, guid: a630fd3be77724f75af8dae62f5f8933, type: 3}
+    - {fileID: 3336612464585399052, guid: a630fd3be77724f75af8dae62f5f8933, type: 3}
+    - {fileID: 2007886861881913749, guid: a630fd3be77724f75af8dae62f5f8933, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  redSprites:
+    idle:
+    - {fileID: -3941205588817801708, guid: 5abba4febbd3b40e6abeb67c18839442, type: 3}
+    - {fileID: -1311538346928607799, guid: 5abba4febbd3b40e6abeb67c18839442, type: 3}
+    - {fileID: 9061017809928840332, guid: 5abba4febbd3b40e6abeb67c18839442, type: 3}
+    - {fileID: 2816803961026093000, guid: 5abba4febbd3b40e6abeb67c18839442, type: 3}
+    - {fileID: -8992955779395479945, guid: 5abba4febbd3b40e6abeb67c18839442, type: 3}
+    - {fileID: -8348883615969327410, guid: 5abba4febbd3b40e6abeb67c18839442, type: 3}
+    run:
+    - {fileID: 6967652028953416279, guid: 5abba4febbd3b40e6abeb67c18839442, type: 3}
+    - {fileID: 2643460017163680173, guid: 5abba4febbd3b40e6abeb67c18839442, type: 3}
+    - {fileID: 4632691727120014139, guid: 5abba4febbd3b40e6abeb67c18839442, type: 3}
+    - {fileID: 1609000180562996012, guid: 5abba4febbd3b40e6abeb67c18839442, type: 3}
+    - {fileID: -34433401289338927, guid: 5abba4febbd3b40e6abeb67c18839442, type: 3}
+    attack:
+    - {fileID: -695306713005872779, guid: 5abba4febbd3b40e6abeb67c18839442, type: 3}
+    - {fileID: 6304825045179546706, guid: 5abba4febbd3b40e6abeb67c18839442, type: 3}
+    - {fileID: 1331590424497945334, guid: 5abba4febbd3b40e6abeb67c18839442, type: 3}
+    - {fileID: 9154888631975266998, guid: 5abba4febbd3b40e6abeb67c18839442, type: 3}
+    - {fileID: -2027995633188227625, guid: 5abba4febbd3b40e6abeb67c18839442, type: 3}
+    - {fileID: 2388170964184467968, guid: 5abba4febbd3b40e6abeb67c18839442, type: 3}
+    - {fileID: -1511832594279345504, guid: 5abba4febbd3b40e6abeb67c18839442, type: 3}
+    - {fileID: -8038958367922497991, guid: 5abba4febbd3b40e6abeb67c18839442, type: 3}
+    - {fileID: 8887172932222764773, guid: 5abba4febbd3b40e6abeb67c18839442, type: 3}
+    - {fileID: 2254877031871590975, guid: 5abba4febbd3b40e6abeb67c18839442, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  projectileSprite: {fileID: 0}
+  attackSoundType: 3
+  displayName: Drone
+  visualScale: 0.6
+  maxHealth: 180
+  moveSpeed: 2.5
+  isFlying: 1
+  damage: 40
+  attackInterval: 1
+  attackRange: 0.5
+  detectionRadius: 3
+  canTarget: 5

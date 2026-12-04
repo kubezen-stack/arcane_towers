@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca698233db63a40f2997fd64d3517740, type: 3}
+  m_Name: Warrior
+  m_EditorClassIdentifier: Assembly-CSharp::UnitData
+  blueSprites:
+    idle:
+    - {fileID: 7384290322352760091, guid: d20a580bd12994d548fc566c98c15b26, type: 3}
+    - {fileID: 5558041129755138300, guid: d20a580bd12994d548fc566c98c15b26, type: 3}
+    - {fileID: 5494728702781700201, guid: d20a580bd12994d548fc566c98c15b26, type: 3}
+    - {fileID: 855971943943930739, guid: d20a580bd12994d548fc566c98c15b26, type: 3}
+    - {fileID: 8590257050535953886, guid: d20a580bd12994d548fc566c98c15b26, type: 3}
+    - {fileID: -1175184007495930954, guid: d20a580bd12994d548fc566c98c15b26, type: 3}
+    - {fileID: -4675935811743254547, guid: d20a580bd12994d548fc566c98c15b26, type: 3}
+    - {fileID: 1839488653993705794, guid: d20a580bd12994d548fc566c98c15b26, type: 3}
+    run:
+    - {fileID: -432731726981308715, guid: 619ddd39e29d14172aacd564fd6209a5, type: 3}
+    - {fileID: 8551124423323264409, guid: 619ddd39e29d14172aacd564fd6209a5, type: 3}
+    - {fileID: -8600065048725663906, guid: 619ddd39e29d14172aacd564fd6209a5, type: 3}
+    - {fileID: 3241423924572654580, guid: 619ddd39e29d14172aacd564fd6209a5, type: 3}
+    - {fileID: -5828329696384875631, guid: 619ddd39e29d14172aacd564fd6209a5, type: 3}
+    - {fileID: 2022560608615539102, guid: 619ddd39e29d14172aacd564fd6209a5, type: 3}
+    attack:
+    - {fileID: -3464697531994304634, guid: 6c81463cfb7d64e7c94becf0a64e5320, type: 3}
+    - {fileID: 8738852634765236386, guid: 6c81463cfb7d64e7c94becf0a64e5320, type: 3}
+    - {fileID: 1435813858662126931, guid: 6c81463cfb7d64e7c94becf0a64e5320, type: 3}
+    - {fileID: 2647078634671427691, guid: 6c81463cfb7d64e7c94becf0a64e5320, type: 3}
+    - {fileID: 7513856361725465591, guid: 6c81463cfb7d64e7c94becf0a64e5320, type: 3}
+    - {fileID: -8056235884627991497, guid: 6c81463cfb7d64e7c94becf0a64e5320, type: 3}
+    - {fileID: 3074494340152884240, guid: 6c81463cfb7d64e7c94becf0a64e5320, type: 3}
+    - {fileID: 3224341164437929707, guid: 6c81463cfb7d64e7c94becf0a64e5320, type: 3}
+    - {fileID: -205774181883186201, guid: 6c81463cfb7d64e7c94becf0a64e5320, type: 3}
+    - {fileID: -8164135769183853208, guid: 6c81463cfb7d64e7c94becf0a64e5320, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  redSprites:
+    idle:
+    - {fileID: 7384290322352760091, guid: 7393b622684d64251a1cfd731889637d, type: 3}
+    - {fileID: 5558041129755138300, guid: 7393b622684d64251a1cfd731889637d, type: 3}
+    - {fileID: 5494728702781700201, guid: 7393b622684d64251a1cfd731889637d, type: 3}
+    - {fileID: 855971943943930739, guid: 7393b622684d64251a1cfd731889637d, type: 3}
+    - {fileID: 8590257050535953886, guid: 7393b622684d64251a1cfd731889637d, type: 3}
+    - {fileID: -1175184007495930954, guid: 7393b622684d64251a1cfd731889637d, type: 3}
+    - {fileID: -4675935811743254547, guid: 7393b622684d64251a1cfd731889637d, type: 3}
+    - {fileID: 1839488653993705794, guid: 7393b622684d64251a1cfd731889637d, type: 3}
+    run:
+    - {fileID: -432731726981308715, guid: 166bc8624a92a4f5fb033045e369e744, type: 3}
+    - {fileID: 8551124423323264409, guid: 166bc8624a92a4f5fb033045e369e744, type: 3}
+    - {fileID: -8600065048725663906, guid: 166bc8624a92a4f5fb033045e369e744, type: 3}
+    - {fileID: 3241423924572654580, guid: 166bc8624a92a4f5fb033045e369e744, type: 3}
+    - {fileID: -5828329696384875631, guid: 166bc8624a92a4f5fb033045e369e744, type: 3}
+    - {fileID: 2022560608615539102, guid: 166bc8624a92a4f5fb033045e369e744, type: 3}
+    attack:
+    - {fileID: -3464697531994304634, guid: ecd7fdf3b69e647d2a32e602dce55883, type: 3}
+    - {fileID: 8738852634765236386, guid: ecd7fdf3b69e647d2a32e602dce55883, type: 3}
+    - {fileID: 1435813858662126931, guid: ecd7fdf3b69e647d2a32e602dce55883, type: 3}
+    - {fileID: 2647078634671427691, guid: ecd7fdf3b69e647d2a32e602dce55883, type: 3}
+    - {fileID: 7513856361725465591, guid: ecd7fdf3b69e647d2a32e602dce55883, type: 3}
+    - {fileID: -8056235884627991497, guid: ecd7fdf3b69e647d2a32e602dce55883, type: 3}
+    - {fileID: 3074494340152884240, guid: ecd7fdf3b69e647d2a32e602dce55883, type: 3}
+    - {fileID: 3224341164437929707, guid: ecd7fdf3b69e647d2a32e602dce55883, type: 3}
+    - {fileID: -205774181883186201, guid: ecd7fdf3b69e647d2a32e602dce55883, type: 3}
+    - {fileID: -8164135769183853208, guid: ecd7fdf3b69e647d2a32e602dce55883, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+  projectileSprite: {fileID: 0}
+  attackSoundType: 1
+  displayName: Warrior
+  visualScale: 0.9
+  maxHealth: 400
+  moveSpeed: 1.5
+  isFlying: 0
+  damage: 50
+  attackInterval: 1
+  attackRange: 0.4
+  detectionRadius: 3
+  canTarget: 5
