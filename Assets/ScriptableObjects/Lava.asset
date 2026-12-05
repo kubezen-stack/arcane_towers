@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9666a61f9bea943eabcf5320ae7c75c5, type: 3}
+  m_Name: Lava
+  m_EditorClassIdentifier: Assembly-CSharp::ArenaData
+  displayName: Lava
+  preview: {fileID: 8300359926503118030, guid: d16425663444f4ce5810d92041cd8644, type: 3}
+  groundSprite: {fileID: 21300000, guid: a03715b9b48af4f00b56b52a58edc5cb, type: 3}
+  groundTint: {r: 1, g: 1, b: 1, a: 1}
+  riverSprite: {fileID: -5242119872975600830, guid: c9e6a700af019402b861ec68cc8b1678, type: 3}
+  riverTint: {r: 1, g: 0.7254902, b: 0.627451, a: 1}
+  lightColor: {r: 1, g: 0.7254902, b: 0.627451, a: 1}
+  lightIntensity: 1
+  sparkleColor: {r: 1, g: 1, b: 1, a: 1}
+  sparkleCount: 0
+  decorGroup: LavaDecor

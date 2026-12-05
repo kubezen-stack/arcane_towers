@@ -48,8 +48,13 @@ public class GameHUD : MonoBehaviour
         energyText = AddLabel(bar, "5 / 10", 44, TextAlignmentOptions.Center);
 
         RectTransform nextRt = NewRect("Next", root);
-        Anchor(nextRt, 0.05f, 0.205f, 0.95f, 0.235f);
-        nextText = AddLabel(nextRt, "", 36, TextAlignmentOptions.Left);
+        Anchor(nextRt, 0.05f, 0.205f, 0.62f, 0.255f);
+        AddImage(nextRt, new Color(0f, 0f, 0f, 0.6f));
+        nextText = AddLabel(nextRt, "", 40, TextAlignmentOptions.Left);
+        nextText.margin = new Vector4(16, 0, 0, 0);
+        nextText.enableAutoSizing = true;
+        nextText.fontSizeMin = 24;
+        nextText.fontSizeMax = 44;
 
         for (int i = 0; i < 4; i++)
         {
@@ -88,14 +93,14 @@ public class GameHUD : MonoBehaviour
         for (int i = 0; i < slotImages.Count && i < cards.Hand.Count; i++)
         {
             CardData card = cards.Hand[i];
-            slotTexts[i].text = card.displayName + "\n" + card.cost;
+            slotTexts[i].text = card.displayName + "\n<size=75%><color=#FFD35A>" + card.cost + " \u25CF</color></size>";
 
             Color baseColor = card.type == CardType.Spell ? SpellColor : Affordable;
             slotImages[i].color = i == player.SelectedIndex ? Selected
                                 : energy.Current >= card.cost ? baseColor : TooExpensive;
         }
 
-        nextText.text = "Next: " + cards.NextCard.displayName;
+        nextText.text = "NEXT: <color=#FFD35A>" + cards.NextCard.displayName + "</color>";
 
         bool spell = player.SelectedIsSpell;
         spellArea.SetActive(spell);
@@ -142,9 +147,12 @@ public class GameHUD : MonoBehaviour
         TextMeshProUGUI t = rt.gameObject.AddComponent<TextMeshProUGUI>();
         t.text = text;
         t.fontSize = size;
+        t.fontStyle = FontStyles.Bold;
         t.alignment = align;
         t.color = Color.white;
         t.raycastTarget = false;
+        t.outlineWidth = 0.28f;
+        t.outlineColor = new Color32(0, 0, 0, 255);
         return t;
     }
 }

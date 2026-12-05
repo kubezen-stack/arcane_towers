@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9666a61f9bea943eabcf5320ae7c75c5, type: 3}
+  m_Name: Autumn
+  m_EditorClassIdentifier: Assembly-CSharp::ArenaData
+  displayName: Autumn
+  preview: {fileID: 6532575859588988245, guid: 11f7f04d9386d43918829ba57b36dbb6, type: 3}
+  groundSprite: {fileID: 4101258130873593252, guid: eaeb1293b8ba8456cb67904e4ed01915, type: 3}
+  groundTint: {r: 1, g: 1, b: 1, a: 1}
+  riverSprite: {fileID: 0}
+  riverTint: {r: 1, g: 1, b: 1, a: 1}
+  lightColor: {r: 1, g: 0.92156863, b: 0.8039216, a: 1}
+  lightIntensity: 1
+  sparkleColor: {r: 1, g: 1, b: 1, a: 1}
+  sparkleCount: 0
+  decorGroup: AutumnDecor
