@@ -11,12 +11,13 @@ public class EnergySystem : MonoBehaviour
     public float Max => maxEnergy;
 
     private void Awake() { Current = startEnergy; }
+    public float RateMultiplier { get; set; } = 1f;
 
     private void Update()
     {
         bool fast = GameManager.Instance != null && GameManager.Instance.IsLastMinute;
         float seconds = fast ? secondsPerEnergyFast : secondsPerEnergy;
-        Current = Mathf.Min(maxEnergy, Current + Time.deltaTime / seconds);
+        Current = Mathf.Min(maxEnergy, Current + Time.deltaTime * RateMultiplier / seconds);
     }
 
     public bool TrySpend(int amount)

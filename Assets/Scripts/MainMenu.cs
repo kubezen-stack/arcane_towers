@@ -20,6 +20,7 @@ public class MainMenu : MonoBehaviour
     [SerializeField] private float smoothTime = 0.22f;
 
     private static readonly Color Gold = new Color(1f, 0.82f, 0.35f, 1f);
+    private readonly List<Image> diffButtons = new List<Image>();
 
     private int selected;
     private float carouselX, carouselVel;
@@ -34,7 +35,7 @@ public class MainMenu : MonoBehaviour
 
     private const int MaxSparkles = 40;
     private readonly List<Image> sparkles = new List<Image>();
-    private readonly List<Vector4> sparkData = new List<Vector4>(); // x, y, speed, phase
+    private readonly List<Vector4> sparkData = new List<Vector4>();
     private Color sparkColor = Color.white;
     private int sparkCount;
     private float heroTimer;
@@ -53,7 +54,6 @@ public class MainMenu : MonoBehaviour
         scaler.matchWidthOrHeight = 0.5f;
         RectTransform root = canvas.GetComponent<RectTransform>();
 
-        // фон: назад і вперед для плавного переходу
         bgBack = NewImage("BgBack", root, Color.white); Stretch(bgBack.rectTransform);
         bgFront = NewImage("BgFront", root, new Color(1, 1, 1, 0)); Stretch(bgFront.rectTransform);
         bgBack.raycastTarget = false; bgFront.raycastTarget = false;
@@ -61,7 +61,6 @@ public class MainMenu : MonoBehaviour
         sparkleRoot = NewRect("Sparkles", root); Stretch(sparkleRoot);
         BuildSparkles();
 
-        // герой зліва внизу
         heroImg = NewImage("Hero", root, Color.white);
         heroImg.raycastTarget = false;
         heroImg.preserveAspect = true;
@@ -72,13 +71,11 @@ public class MainMenu : MonoBehaviour
         if (heroFrames != null && heroFrames.Length > 0) SetHeroFrame(0);
         else heroImg.enabled = false;
 
-        // заголовок
         TMP_Text title = NewLabel("Title", root, "ARCANE TOWERS", 110, Gold);
         PlaceTop(title.rectTransform, -150, 200);
         TMP_Text sub = NewLabel("Sub", root, "CHOOSE YOUR ARENA", 48, Color.white);
         PlaceTop(sub.rectTransform, -280, 80);
 
-        // карусель карток
         RectTransform viewport = NewRect("Viewport", root);
         viewport.anchorMin = viewport.anchorMax = new Vector2(0.5f, 0.5f);
         viewport.sizeDelta = new Vector2(1080, 560);
@@ -103,7 +100,6 @@ public class MainMenu : MonoBehaviour
             cardGroups.Add(rt.gameObject.AddComponent<CanvasGroup>());
         }
 
-        // назва арени + стрілки
         nameText = NewLabel("ArenaName", root, "", 72, Color.white);
         nameText.rectTransform.anchorMin = nameText.rectTransform.anchorMax = new Vector2(0.5f, 0.5f);
         nameText.rectTransform.sizeDelta = new Vector2(560, 100);
@@ -111,7 +107,6 @@ public class MainMenu : MonoBehaviour
         leftBtn = NewArrow("Left", root, "<", new Vector2(-380, -190), () => Select(selected - 1));
         rightBtn = NewArrow("Right", root, ">", new Vector2(380, -190), () => Select(selected + 1));
 
-        // PLAY справа внизу
         RectTransform play = NewRect("Play", root);
         play.anchorMin = play.anchorMax = new Vector2(1, 0);
         play.pivot = new Vector2(1, 0);
@@ -124,6 +119,28 @@ public class MainMenu : MonoBehaviour
         pb.onClick.AddListener(Play);
         TMP_Text pt = NewLabel("Label", play, "PLAY", 80, Color.white);
         Stretch(pt.rectTransform);
+
+        TMP_Text dl = NewLabel("DiffLabel", root, "DIFFICULTY", 44, Color.white);
+        dl.rectTransform.anchorMin = dl.rectTransform.anchorMax = new Vector2(0.5f, 0.5f);
+        dl.rectTransform.sizeDelta = new Vector2(500, 70);
+        dl.rectTransform.anchoredPosition = new Vector2(0, -330);
+        string[] names = { "EASY", "NORMAL", "HARD" };
+        for (int i = 0; i < 3; i++)
+        {
+            int idx = i;
+            RectTransform rt = NewRect("Diff" + i, root);
+            rt.anchorMin = rt.anchorMax = new Vector2(0.5f, 0.5f);
+            rt.sizeDelta = new Vector2(280, 100);
+            rt.anchoredPosition = new Vector2((i - 1) * 300, -420);
+            Image img = rt.gameObject.AddComponent<Image>();
+            Button b = rt.gameObject.AddComponent<Button>();
+            b.targetGraphic = img;
+            b.onClick.AddListener(() => SetDifficulty((AIDifficulty)idx));
+            TMP_Text t = NewLabel("Label", rt, names[i], 46, Color.white);
+            Stretch(t.rectTransform);
+            diffButtons.Add(img);
+        }
+        SetDifficulty(DifficultySelection.Current);
 
         carouselX = -selected * cardSpacing;
         ApplyArena(selected, true);
@@ -140,7 +157,6 @@ public class MainMenu : MonoBehaviour
             if (Keyboard.current.enterKey.wasPressedThisFrame) Play();
         }
 
-        // плавна карусель
         float target = -selected * cardSpacing;
         carouselX = Mathf.SmoothDamp(carouselX, target, ref carouselVel, smoothTime);
         carousel.anchoredPosition = new Vector2(carouselX, 0);
@@ -151,7 +167,6 @@ public class MainMenu : MonoBehaviour
             cardGroups[i].alpha = Mathf.Lerp(1f, 0.4f, d);
         }
 
-        // плавний перехід фону
         if (fade < 1f)
         {
             fade = Mathf.Min(1f, fade + Time.deltaTime / 0.45f);
@@ -167,7 +182,6 @@ public class MainMenu : MonoBehaviour
 
         UpdateSparkles();
 
-        // анімація героя
         if (heroFrames != null && heroFrames.Length > 0)
         {
             heroTimer += Time.deltaTime;
@@ -181,6 +195,13 @@ public class MainMenu : MonoBehaviour
         if (index == selected) return;
         selected = index;
         ApplyArena(selected, false);
+    }
+
+    private void SetDifficulty(AIDifficulty d)
+    {
+        DifficultySelection.Current = d;
+        for (int i = 0; i < diffButtons.Count; i++)
+            diffButtons[i].color = i == (int)d ? new Color(0.9f, 0.5f, 0.1f, 1f) : new Color(0f, 0f, 0f, 0.55f);
     }
 
     private void ApplyArena(int i, bool instant)
@@ -226,7 +247,6 @@ public class MainMenu : MonoBehaviour
         heroImg.rectTransform.sizeDelta = new Vector2(heroHeight * aspect, heroHeight);
     }
 
-    // ---------- іскри ----------
     private void BuildSparkles()
     {
         Sprite dot = MakeDot();
@@ -273,7 +293,6 @@ public class MainMenu : MonoBehaviour
         return Sprite.Create(t, new Rect(0, 0, n, n), new Vector2(0.5f, 0.5f), 100f);
     }
 
-    // ---------- UI-помічники ----------
     private static RectTransform NewRect(string name, RectTransform parent)
     {
         var rt = new GameObject(name, typeof(RectTransform)).GetComponent<RectTransform>();

@@ -8,11 +8,29 @@ public class AIController : MonoBehaviour
     [SerializeField] private Unit unitPrefab;
     [SerializeField] private Transform leftLane;
     [SerializeField] private Transform rightLane;
-    [SerializeField] private float thinkInterval = 1.5f;
 
+    [Header("Difficulty")]
+    [SerializeField] private bool useMenuDifficulty = true;
+    [SerializeField] private AIDifficulty fallbackDifficulty = AIDifficulty.Normal;
+
+    private float thinkInterval = 1.5f;
+    private float skipChance = 0.1f;
     private float timer;
 
-    private void Start() { timer = thinkInterval; }
+    private void Start()
+    {
+        AIDifficulty d = useMenuDifficulty ? DifficultySelection.Current : fallbackDifficulty;
+        switch (d)
+        {
+            case AIDifficulty.Easy:
+                thinkInterval = 3.0f; skipChance = 0.35f; energy.RateMultiplier = 0.7f; break;
+            case AIDifficulty.Hard:
+                thinkInterval = 1.0f; skipChance = 0.0f; energy.RateMultiplier = 1.3f; break;
+            default:
+                thinkInterval = 1.5f; skipChance = 0.1f; energy.RateMultiplier = 1.0f; break;
+        }
+        timer = thinkInterval;
+    }
 
     private void Update()
     {
@@ -22,6 +40,7 @@ public class AIController : MonoBehaviour
         if (timer > 0f) return;
 
         timer = thinkInterval;
+        if (Random.value < skipChance) return;
         Think();
     }
 
