@@ -9,6 +9,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private GameObject resultPanel;
     [SerializeField] private TMP_Text resultText;
     [SerializeField] private float matchDuration = 240f;
+    [SerializeField] private ResultScreen resultScreen;
 
     public float TimeLeft { get; private set; }
     public bool IsLastMinute => TimeLeft <= 60f;
@@ -72,11 +73,22 @@ public class GameManager : MonoBehaviour
         if (MatchEnded) return;
         MatchEnded = true;
 
-        if (resultText != null)
-            resultText.text = winner == null ? "DRAW"
-                            : winner == Team.Player ? "VICTORY" : "DEFEAT";
-        if (resultPanel != null)
-            resultPanel.SetActive(true);
+        MatchResult result = winner == null ? MatchResult.Draw
+                           : winner == Team.Player ? MatchResult.Victory : MatchResult.Defeat;
+        int destroyed = Mathf.Clamp(3 - CountTowers(Team.Enemy), 0, 3);
+        int stars = result == MatchResult.Victory ? Mathf.Max(1, destroyed) : destroyed;
+        string sub = "Enemy towers destroyed: " + destroyed + " / 3";
+
+        if (resultScreen != null)
+        {
+            resultScreen.Show(result, stars, sub);
+        }
+        else
+        {
+            if (resultText != null)
+                resultText.text = result == MatchResult.Draw ? "DRAW" : result == MatchResult.Victory ? "VICTORY" : "DEFEAT";
+            if (resultPanel != null) resultPanel.SetActive(true);
+        }
 
         if (winner == Team.Player) GameAudio.Victory();
         else if (winner == Team.Enemy) GameAudio.Defeat();
