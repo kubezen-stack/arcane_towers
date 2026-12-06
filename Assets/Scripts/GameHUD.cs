@@ -15,6 +15,7 @@ public class GameHUD : MonoBehaviour
     private GameObject lanePanel;
     private GameObject spellArea;
     private readonly List<Image> slotImages = new List<Image>();
+    private readonly List<Image> slotIcons = new List<Image>();
     private readonly List<TMP_Text> slotTexts = new List<TMP_Text>();
 
     private static readonly Color Affordable = new Color(0.15f, 0.3f, 0.7f, 0.95f);
@@ -66,7 +67,21 @@ public class GameHUD : MonoBehaviour
             btn.targetGraphic = img;
             btn.onClick.AddListener(() => player.SelectCard(index));
             slotImages.Add(img);
-            slotTexts.Add(AddLabel(rt, "", 44, TextAlignmentOptions.Center));
+
+            RectTransform iconRt = NewRect("Icon", rt);
+            Anchor(iconRt, 0.1f, 0.42f, 0.9f, 0.98f);
+            Image icon = iconRt.gameObject.AddComponent<Image>();
+            icon.preserveAspect = true;
+            icon.raycastTarget = false;
+            icon.enabled = false;
+            slotIcons.Add(icon);
+
+            TMP_Text lbl = AddLabel(rt, "", 44, TextAlignmentOptions.Center);
+            lbl.rectTransform.anchorMax = new Vector2(1f, 0.42f);
+            lbl.enableAutoSizing = true;
+            lbl.fontSizeMin = 18;
+            lbl.fontSizeMax = 40;
+            slotTexts.Add(lbl);
         }
 
         RectTransform lanes = NewRect("Lanes", root);
@@ -94,6 +109,8 @@ public class GameHUD : MonoBehaviour
         {
             CardData card = cards.Hand[i];
             slotTexts[i].text = card.displayName + "\n<size=75%><color=#FFD35A>" + card.cost + " \u25CF</color></size>";
+            slotIcons[i].sprite = card.icon;
+            slotIcons[i].enabled = card.icon != null;
 
             Color baseColor = card.type == CardType.Spell ? SpellColor : Affordable;
             slotImages[i].color = i == player.SelectedIndex ? Selected
