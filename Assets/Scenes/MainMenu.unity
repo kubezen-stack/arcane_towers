@@ -243,9 +243,18 @@ MonoBehaviour:
   - {fileID: -4675935811743254547, guid: d20a580bd12994d548fc566c98c15b26, type: 3}
   - {fileID: 1839488653993705794, guid: d20a580bd12994d548fc566c98c15b26, type: 3}
   heroFps: 8
-  heroHeight: 640
+  heroSize: 360
   cardSpacing: 440
   smoothTime: 0.22
+  menuBackground: {fileID: -7443756053782179069, guid: c1bfe0c0bab324b11bb206b304dd84a2, type: 3}
+  titlePlate: {fileID: 5639615412163312698, guid: 4bbdb632fec064ed09436d1bcbcd0503, type: 3}
+  arrowLeft: {fileID: 9184959684750031955, guid: 2ea755f1e8ef54efdbc32376aa6f8a9b, type: 3}
+  arrowRight: {fileID: 3312798837105470071, guid: 56261e46cf8884f63bfc48247eeb351a, type: 3}
+  btnEasy: {fileID: 2571049152239153400, guid: ff03cf3ba04fc4bca897c60cfe58ccfe, type: 3}
+  btnNormal: {fileID: -1690076514967444377, guid: 025ef2327d7b04c35ad83462f2a5ea6b, type: 3}
+  btnHard: {fileID: 7158726796229424830, guid: 8f55917a4b155426a9f07db7fa468e15, type: 3}
+  btnPlay: {fileID: -3227648988771511903, guid: 8863b14575f6345c691ab13637a1898d, type: 3}
+  namePlate: {fileID: 348738644516850638, guid: 6393f61d8703d4b1e993508a34cf3979, type: 3}
 --- !u!4 &1100457571
 Transform:
   m_ObjectHideFlags: 0

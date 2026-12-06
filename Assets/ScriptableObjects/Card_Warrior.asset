@@ -15,7 +15,7 @@ MonoBehaviour:
   displayName: Warrior
   cost: 3
   type: 0
-  icon: {fileID: 0}
+  icon: {fileID: 2119572679851325784, guid: 5bba60aac949e4249b7ffc48938c2813, type: 3}
   unit: {fileID: 11400000, guid: 8c89cff238a2241a185fb89bc95faf5f, type: 2}
   effect: 0
   radius: 2

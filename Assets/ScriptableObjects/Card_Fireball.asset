@@ -15,7 +15,7 @@ MonoBehaviour:
   displayName: Fireball
   cost: 4
   type: 1
-  icon: {fileID: 0}
+  icon: {fileID: 3450096102820895434, guid: 3586bf202ed5141e6924266fdaaace3a, type: 3}
   unit: {fileID: 0}
   effect: 0
   radius: 1.8

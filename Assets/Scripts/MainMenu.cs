@@ -10,16 +10,28 @@ public class MainMenu : MonoBehaviour
     [SerializeField] private List<ArenaData> arenas = new List<ArenaData>();
     [SerializeField] private string gameScene = "Game";
 
-    [Header("Hero (left, animated)")]
+    [Header("Hero (bottom-left, animated)")]
     [SerializeField] private Sprite[] heroFrames;
     [SerializeField] private float heroFps = 8f;
-    [SerializeField] private float heroHeight = 640f;
+    [SerializeField] private float heroSize = 360f;
 
     [Header("Carousel")]
     [SerializeField] private float cardSpacing = 440f;
     [SerializeField] private float smoothTime = 0.22f;
 
+    [Header("Menu UI sprites (optional, fall back to plain colors)")]
+    [SerializeField] private Sprite menuBackground;
+    [SerializeField] private Sprite titlePlate;
+    [SerializeField] private Sprite arrowLeft;
+    [SerializeField] private Sprite arrowRight;
+    [SerializeField] private Sprite btnEasy;
+    [SerializeField] private Sprite btnNormal;
+    [SerializeField] private Sprite btnHard;
+    [SerializeField] private Sprite btnPlay;
+    [SerializeField] private Sprite namePlate;
+
     private static readonly Color Gold = new Color(1f, 0.82f, 0.35f, 1f);
+    private static readonly Color Dim = new Color(0.5f, 0.5f, 0.5f, 1f);
     private readonly List<Image> diffButtons = new List<Image>();
 
     private int selected;
@@ -27,10 +39,9 @@ public class MainMenu : MonoBehaviour
     private RectTransform carousel, sparkleRoot;
     private readonly List<RectTransform> cards = new List<RectTransform>();
     private readonly List<CanvasGroup> cardGroups = new List<CanvasGroup>();
-    private Image bgBack, bgFront, heroImg;
+    private Image bgImg, heroImg;
     private Button leftBtn, rightBtn;
     private TMP_Text nameText;
-    private float fade = 1f;
     private Color targetTint = Color.white;
 
     private const int MaxSparkles = 40;
@@ -54,28 +65,57 @@ public class MainMenu : MonoBehaviour
         scaler.matchWidthOrHeight = 0.5f;
         RectTransform root = canvas.GetComponent<RectTransform>();
 
-        bgBack = NewImage("BgBack", root, Color.white); Stretch(bgBack.rectTransform);
-        bgFront = NewImage("BgFront", root, new Color(1, 1, 1, 0)); Stretch(bgFront.rectTransform);
-        bgBack.raycastTarget = false; bgFront.raycastTarget = false;
+        // ---- background: one picture, covers the whole screen, softly tinted per arena
+        bgImg = NewImage("Bg", root, Color.white);
+        bgImg.raycastTarget = false;
+        if (menuBackground != null)
+        {
+            bgImg.sprite = menuBackground;
+            RectTransform br = bgImg.rectTransform;
+            br.anchorMin = br.anchorMax = new Vector2(0.5f, 0.5f);
+            var fitter = bgImg.gameObject.AddComponent<AspectRatioFitter>();
+            fitter.aspectMode = AspectRatioFitter.AspectMode.EnvelopeParent;
+            fitter.aspectRatio = menuBackground.rect.width / menuBackground.rect.height;
+        }
+        else
+        {
+            Stretch(bgImg.rectTransform);
+        }
 
         sparkleRoot = NewRect("Sparkles", root); Stretch(sparkleRoot);
         BuildSparkles();
 
+        // ---- hero (behind the UI, bottom-left next to PLAY)
         heroImg = NewImage("Hero", root, Color.white);
         heroImg.raycastTarget = false;
         heroImg.preserveAspect = true;
         RectTransform hr = heroImg.rectTransform;
         hr.anchorMin = hr.anchorMax = new Vector2(0, 0);
         hr.pivot = new Vector2(0, 0);
-        hr.anchoredPosition = new Vector2(10, 150);
+        hr.anchoredPosition = new Vector2(10, 40);
         if (heroFrames != null && heroFrames.Length > 0) SetHeroFrame(0);
         else heroImg.enabled = false;
 
-        TMP_Text title = NewLabel("Title", root, "ARCANE TOWERS", 110, Gold);
-        PlaceTop(title.rectTransform, -150, 200);
-        TMP_Text sub = NewLabel("Sub", root, "CHOOSE YOUR ARENA", 48, Color.white);
-        PlaceTop(sub.rectTransform, -280, 80);
+        // ---- title plate (top)
+        RectTransform tp = NewRect("TitlePlate", root);
+        tp.anchorMin = tp.anchorMax = new Vector2(0.5f, 1f);
+        tp.pivot = new Vector2(0.5f, 1f);
+        tp.sizeDelta = new Vector2(860, 318);
+        tp.anchoredPosition = new Vector2(0, -30);
+        Image tpImg = tp.gameObject.AddComponent<Image>();
+        tpImg.raycastTarget = false;
+        tpImg.preserveAspect = true;
+        Skin(tpImg, titlePlate, new Color(0f, 0f, 0f, 0.35f));
+        TMP_Text title = NewLabel("Title", tp, "ARCANE TOWERS", 80, Gold);
+        FitText(title, 40, 80);
+        Stretch(title.rectTransform);
+        title.rectTransform.offsetMin = new Vector2(190, 90);   // keep text inside the plate
+        title.rectTransform.offsetMax = new Vector2(-190, -90);
 
+        TMP_Text sub = NewLabel("Sub", root, "CHOOSE YOUR ARENA", 48, Color.white);
+        PlaceTop(sub.rectTransform, -400, 80);
+
+        // ---- arena carousel
         RectTransform viewport = NewRect("Viewport", root);
         viewport.anchorMin = viewport.anchorMax = new Vector2(0.5f, 0.5f);
         viewport.sizeDelta = new Vector2(1080, 560);
@@ -100,47 +140,66 @@ public class MainMenu : MonoBehaviour
             cardGroups.Add(rt.gameObject.AddComponent<CanvasGroup>());
         }
 
-        nameText = NewLabel("ArenaName", root, "", 72, Color.white);
-        nameText.rectTransform.anchorMin = nameText.rectTransform.anchorMax = new Vector2(0.5f, 0.5f);
-        nameText.rectTransform.sizeDelta = new Vector2(560, 100);
-        nameText.rectTransform.anchoredPosition = new Vector2(0, -190);
-        leftBtn = NewArrow("Left", root, "<", new Vector2(-380, -190), () => Select(selected - 1));
-        rightBtn = NewArrow("Right", root, ">", new Vector2(380, -190), () => Select(selected + 1));
+        // ---- arena name plate + arrows
+        RectTransform np = NewRect("NamePlate", root);
+        np.anchorMin = np.anchorMax = new Vector2(0.5f, 0.5f);
+        np.sizeDelta = new Vector2(580, 120);
+        np.anchoredPosition = new Vector2(0, -190);
+        Image npImg = np.gameObject.AddComponent<Image>();
+        npImg.raycastTarget = false;
+        npImg.preserveAspect = true;
+        Skin(npImg, namePlate, new Color(0f, 0f, 0f, 0.45f));
+        nameText = NewLabel("ArenaName", np, "", 56, Color.white);
+        FitText(nameText, 28, 56);
+        Stretch(nameText.rectTransform);
+        nameText.rectTransform.offsetMin = new Vector2(70, 15);
+        nameText.rectTransform.offsetMax = new Vector2(-70, -15);
 
-        RectTransform play = NewRect("Play", root);
-        play.anchorMin = play.anchorMax = new Vector2(1, 0);
-        play.pivot = new Vector2(1, 0);
-        play.sizeDelta = new Vector2(440, 160);
-        play.anchoredPosition = new Vector2(-50, 200);
-        Image playImg = play.gameObject.AddComponent<Image>();
-        playImg.color = new Color(0.9f, 0.5f, 0.1f, 1f);
-        Button pb = play.gameObject.AddComponent<Button>();
-        pb.targetGraphic = playImg;
-        pb.onClick.AddListener(Play);
-        TMP_Text pt = NewLabel("Label", play, "PLAY", 80, Color.white);
-        Stretch(pt.rectTransform);
+        leftBtn = NewArrow("Left", root, arrowLeft, "<", new Vector2(-400, -190), () => Select(selected - 1));
+        rightBtn = NewArrow("Right", root, arrowRight, ">", new Vector2(400, -190), () => Select(selected + 1));
 
+        // ---- difficulty (above the bottom zone)
         TMP_Text dl = NewLabel("DiffLabel", root, "DIFFICULTY", 44, Color.white);
-        dl.rectTransform.anchorMin = dl.rectTransform.anchorMax = new Vector2(0.5f, 0.5f);
+        dl.rectTransform.anchorMin = dl.rectTransform.anchorMax = new Vector2(0.5f, 0f);
         dl.rectTransform.sizeDelta = new Vector2(500, 70);
-        dl.rectTransform.anchoredPosition = new Vector2(0, -330);
+        dl.rectTransform.anchoredPosition = new Vector2(0, 625);
         string[] names = { "EASY", "NORMAL", "HARD" };
+        Sprite[] diffSprites = { btnEasy, btnNormal, btnHard };
+        Color[] diffFallback = { new Color(0.25f, 0.65f, 0.25f), new Color(0.9f, 0.5f, 0.1f), new Color(0.8f, 0.2f, 0.2f) };
         for (int i = 0; i < 3; i++)
         {
             int idx = i;
             RectTransform rt = NewRect("Diff" + i, root);
-            rt.anchorMin = rt.anchorMax = new Vector2(0.5f, 0.5f);
-            rt.sizeDelta = new Vector2(280, 100);
-            rt.anchoredPosition = new Vector2((i - 1) * 300, -420);
+            rt.anchorMin = rt.anchorMax = new Vector2(0.5f, 0f);
+            rt.sizeDelta = new Vector2(300, 162);
+            rt.anchoredPosition = new Vector2((i - 1) * 320, 500);
             Image img = rt.gameObject.AddComponent<Image>();
+            img.preserveAspect = true;
+            Skin(img, diffSprites[i], diffFallback[i]);
             Button b = rt.gameObject.AddComponent<Button>();
             b.targetGraphic = img;
+            b.transition = Selectable.Transition.None;
             b.onClick.AddListener(() => SetDifficulty((AIDifficulty)idx));
             TMP_Text t = NewLabel("Label", rt, names[i], 46, Color.white);
             Stretch(t.rectTransform);
             diffButtons.Add(img);
         }
         SetDifficulty(DifficultySelection.Current);
+
+        // ---- PLAY (bottom-right, hero stands on the left)
+        RectTransform play = NewRect("Play", root);
+        play.anchorMin = play.anchorMax = new Vector2(1, 0);
+        play.pivot = new Vector2(1, 0);
+        play.sizeDelta = new Vector2(620, 190);
+        play.anchoredPosition = new Vector2(-40, 70);
+        Image playImg = play.gameObject.AddComponent<Image>();
+        playImg.preserveAspect = true;
+        Skin(playImg, btnPlay, new Color(0.9f, 0.5f, 0.1f, 1f));
+        Button pb = play.gameObject.AddComponent<Button>();
+        pb.targetGraphic = playImg;
+        pb.onClick.AddListener(Play);
+        TMP_Text pt = NewLabel("Label", play, "PLAY", 90, Color.white);
+        Stretch(pt.rectTransform);
 
         carouselX = -selected * cardSpacing;
         ApplyArena(selected, true);
@@ -167,18 +226,7 @@ public class MainMenu : MonoBehaviour
             cardGroups[i].alpha = Mathf.Lerp(1f, 0.4f, d);
         }
 
-        if (fade < 1f)
-        {
-            fade = Mathf.Min(1f, fade + Time.deltaTime / 0.45f);
-            Color c = targetTint; c.a = fade;
-            bgFront.color = c;
-            if (fade >= 1f)
-            {
-                bgBack.sprite = bgFront.sprite; bgBack.type = bgFront.type;
-                bgBack.color = targetTint;
-                bgFront.color = new Color(1, 1, 1, 0);
-            }
-        }
+        bgImg.color = Color.Lerp(bgImg.color, targetTint, Time.deltaTime * 4f);
 
         UpdateSparkles();
 
@@ -200,8 +248,16 @@ public class MainMenu : MonoBehaviour
     private void SetDifficulty(AIDifficulty d)
     {
         DifficultySelection.Current = d;
+        Sprite[] diffSprites = { btnEasy, btnNormal, btnHard };
+        Color[] diffFallback = { new Color(0.25f, 0.65f, 0.25f), new Color(0.9f, 0.5f, 0.1f), new Color(0.8f, 0.2f, 0.2f) };
         for (int i = 0; i < diffButtons.Count; i++)
-            diffButtons[i].color = i == (int)d ? new Color(0.9f, 0.5f, 0.1f, 1f) : new Color(0f, 0f, 0f, 0.55f);
+        {
+            bool on = i == (int)d;
+            Color baseCol = diffSprites[i] != null ? Color.white : diffFallback[i];
+            diffButtons[i].color = on ? baseCol : baseCol * Dim;
+            diffButtons[i].color = new Color(diffButtons[i].color.r, diffButtons[i].color.g, diffButtons[i].color.b, 1f);
+            diffButtons[i].rectTransform.localScale = Vector3.one * (on ? 1.1f : 0.95f);
+        }
     }
 
     private void ApplyArena(int i, bool instant)
@@ -211,22 +267,10 @@ public class MainMenu : MonoBehaviour
         if (leftBtn) leftBtn.interactable = i > 0;
         if (rightBtn) rightBtn.interactable = i < arenas.Count - 1;
 
-        targetTint = a.groundTint * a.lightColor * 0.62f;
+        // background keeps its own colors, only a soft arena tint on top
+        targetTint = Color.Lerp(Color.white, a.groundTint, 0.4f);
         targetTint.a = 1f;
-        bool tile = a.groundSprite != null && a.groundSprite.rect.width <= 128f;
-        bgFront.sprite = a.groundSprite;
-        bgFront.type = tile ? Image.Type.Tiled : Image.Type.Simple;
-        if (instant)
-        {
-            bgBack.sprite = a.groundSprite; bgBack.type = bgFront.type;
-            bgBack.color = targetTint; bgFront.color = new Color(1, 1, 1, 0);
-            fade = 1f;
-        }
-        else
-        {
-            fade = 0f;
-            bgFront.color = new Color(targetTint.r, targetTint.g, targetTint.b, 0f);
-        }
+        if (instant) bgImg.color = targetTint;
 
         sparkColor = a.sparkleColor;
         sparkCount = Mathf.Min(a.sparkleCount > 0 ? a.sparkleCount : 12, MaxSparkles);
@@ -244,7 +288,7 @@ public class MainMenu : MonoBehaviour
         if (s == null) return;
         heroImg.sprite = s;
         float aspect = s.rect.width / s.rect.height;
-        heroImg.rectTransform.sizeDelta = new Vector2(heroHeight * aspect, heroHeight);
+        heroImg.rectTransform.sizeDelta = new Vector2(heroSize * aspect, heroSize);
     }
 
     private void BuildSparkles()
@@ -293,6 +337,20 @@ public class MainMenu : MonoBehaviour
         return Sprite.Create(t, new Rect(0, 0, n, n), new Vector2(0.5f, 0.5f), 100f);
     }
 
+    // Use the sprite if it is assigned, otherwise a plain color
+    private static void Skin(Image img, Sprite s, Color fallback)
+    {
+        if (s != null) { img.sprite = s; img.color = Color.white; }
+        else img.color = fallback;
+    }
+
+    private static void FitText(TMP_Text t, float min, float max)
+    {
+        t.enableAutoSizing = true;
+        t.fontSizeMin = min;
+        t.fontSizeMax = max;
+    }
+
     private static RectTransform NewRect(string name, RectTransform parent)
     {
         var rt = new GameObject(name, typeof(RectTransform)).GetComponent<RectTransform>();
@@ -335,19 +393,23 @@ public class MainMenu : MonoBehaviour
         return t;
     }
 
-    private Button NewArrow(string name, RectTransform parent, string symbol, Vector2 pos, UnityEngine.Events.UnityAction onClick)
+    private Button NewArrow(string name, RectTransform parent, Sprite sprite, string symbol, Vector2 pos, UnityEngine.Events.UnityAction onClick)
     {
         RectTransform rt = NewRect(name, parent);
         rt.anchorMin = rt.anchorMax = new Vector2(0.5f, 0.5f);
-        rt.sizeDelta = new Vector2(130, 130);
+        rt.sizeDelta = new Vector2(140, 126);
         rt.anchoredPosition = pos;
         Image img = rt.gameObject.AddComponent<Image>();
-        img.color = new Color(0f, 0f, 0f, 0.55f);
+        img.preserveAspect = true;
+        Skin(img, sprite, new Color(0f, 0f, 0f, 0.55f));
         Button b = rt.gameObject.AddComponent<Button>();
         b.targetGraphic = img;
         b.onClick.AddListener(onClick);
-        TMP_Text t = NewLabel("Label", rt, symbol, 90, Gold);
-        Stretch(t.rectTransform);
+        if (sprite == null)
+        {
+            TMP_Text t = NewLabel("Label", rt, symbol, 90, Gold);
+            Stretch(t.rectTransform);
+        }
         return b;
     }
 }

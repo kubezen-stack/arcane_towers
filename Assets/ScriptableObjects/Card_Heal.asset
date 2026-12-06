@@ -15,7 +15,7 @@ MonoBehaviour:
   displayName: Heal
   cost: 3
   type: 1
-  icon: {fileID: 0}
+  icon: {fileID: 2957378251697176485, guid: 2856f135c822941ae9c7898c9b9da005, type: 3}
   unit: {fileID: 0}
   effect: 1
   radius: 2

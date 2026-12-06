@@ -15,7 +15,7 @@ MonoBehaviour:
   displayName: Drone
   cost: 3
   type: 0
-  icon: {fileID: 0}
+  icon: {fileID: 8775478841742076706, guid: 0a3473511f40c40e0b15e06da51c5567, type: 3}
   unit: {fileID: 11400000, guid: 902c935837545421db6ace2992f0520f, type: 2}
   effect: 0
   radius: 2

@@ -15,7 +15,7 @@ MonoBehaviour:
   displayName: Golem
   cost: 5
   type: 0
-  icon: {fileID: 0}
+  icon: {fileID: -3464973358122874499, guid: 73e7bc68a60cf4e3c87681d40ac1ccbb, type: 3}
   unit: {fileID: 11400000, guid: 7618ca64ddc0f47b3b1d85c069527c20, type: 2}
   effect: 0
   radius: 2

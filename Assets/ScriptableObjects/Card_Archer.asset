@@ -15,7 +15,7 @@ MonoBehaviour:
   displayName: Archer
   cost: 3
   type: 0
-  icon: {fileID: 0}
+  icon: {fileID: -5414287645184229653, guid: e024cc742e32e4d61a351bc0ec3ff283, type: 3}
   unit: {fileID: 11400000, guid: 38ad4c47233e146cf8c02794d0f89f31, type: 2}
   effect: 0
   radius: 2
