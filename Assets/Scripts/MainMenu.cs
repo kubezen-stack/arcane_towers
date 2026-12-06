@@ -1,3 +1,4 @@
+using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
@@ -30,6 +31,13 @@ public class MainMenu : MonoBehaviour
     [SerializeField] private Sprite btnPlay;
     [SerializeField] private Sprite namePlate;
 
+    [Header("Sound")]
+    [SerializeField] private AudioClip clickClip;
+    [SerializeField, Range(0f, 1f)] private float clickVolume = 0.8f;
+
+    [Header("Deck screen")]
+    [SerializeField] private List<CardData> allCards = new List<CardData>();
+
     private static readonly Color Gold = new Color(1f, 0.82f, 0.35f, 1f);
     private static readonly Color Dim = new Color(0.5f, 0.5f, 0.5f, 1f);
     private readonly List<Image> diffButtons = new List<Image>();
@@ -50,6 +58,18 @@ public class MainMenu : MonoBehaviour
     private Color sparkColor = Color.white;
     private int sparkCount;
     private float heroTimer;
+    private AudioSource sfx;
+    private bool starting;
+
+    private const float TabBarHeight = 150f;
+    private GameObject battlePage, deckPanel;
+    private int currentTab;
+    private readonly List<Image> tabImgs = new List<Image>();
+    private readonly List<TMP_Text> tabTexts = new List<TMP_Text>();
+    private TMP_Text deckCounter;
+    private readonly List<CardData> picked = new List<CardData>();
+    private readonly List<Image> tileBorders = new List<Image>();
+    private readonly List<CanvasGroup> tileGroups = new List<CanvasGroup>();
 
     private void Start()
     {
@@ -85,19 +105,28 @@ public class MainMenu : MonoBehaviour
         sparkleRoot = NewRect("Sparkles", root); Stretch(sparkleRoot);
         BuildSparkles();
 
+        // pages: the battle page sits above the bottom tab bar
+        bool hasDeck = allCards.Count >= DeckSelection.DeckSize;
+        float tabH = hasDeck ? TabBarHeight : 0f;
+        RectTransform page = NewRect("BattlePage", root);
+        page.anchorMin = Vector2.zero; page.anchorMax = Vector2.one;
+        page.offsetMin = new Vector2(0, tabH); page.offsetMax = Vector2.zero;
+        battlePage = page.gameObject;
+
+
         // ---- hero (behind the UI, bottom-left next to PLAY)
-        heroImg = NewImage("Hero", root, Color.white);
+        heroImg = NewImage("Hero", page, Color.white);
         heroImg.raycastTarget = false;
         heroImg.preserveAspect = true;
         RectTransform hr = heroImg.rectTransform;
         hr.anchorMin = hr.anchorMax = new Vector2(0, 0);
         hr.pivot = new Vector2(0, 0);
-        hr.anchoredPosition = new Vector2(10, 40);
+        hr.anchoredPosition = new Vector2(10, 20);
         if (heroFrames != null && heroFrames.Length > 0) SetHeroFrame(0);
         else heroImg.enabled = false;
 
         // ---- title plate (top)
-        RectTransform tp = NewRect("TitlePlate", root);
+        RectTransform tp = NewRect("TitlePlate", page);
         tp.anchorMin = tp.anchorMax = new Vector2(0.5f, 1f);
         tp.pivot = new Vector2(0.5f, 1f);
         tp.sizeDelta = new Vector2(860, 318);
@@ -112,11 +141,11 @@ public class MainMenu : MonoBehaviour
         title.rectTransform.offsetMin = new Vector2(190, 90);   // keep text inside the plate
         title.rectTransform.offsetMax = new Vector2(-190, -90);
 
-        TMP_Text sub = NewLabel("Sub", root, "CHOOSE YOUR ARENA", 48, Color.white);
+        TMP_Text sub = NewLabel("Sub", page, "CHOOSE YOUR ARENA", 48, Color.white);
         PlaceTop(sub.rectTransform, -400, 80);
 
         // ---- arena carousel
-        RectTransform viewport = NewRect("Viewport", root);
+        RectTransform viewport = NewRect("Viewport", page);
         viewport.anchorMin = viewport.anchorMax = new Vector2(0.5f, 0.5f);
         viewport.sizeDelta = new Vector2(1080, 560);
         viewport.anchoredPosition = new Vector2(0, 170);
@@ -141,7 +170,7 @@ public class MainMenu : MonoBehaviour
         }
 
         // ---- arena name plate + arrows
-        RectTransform np = NewRect("NamePlate", root);
+        RectTransform np = NewRect("NamePlate", page);
         np.anchorMin = np.anchorMax = new Vector2(0.5f, 0.5f);
         np.sizeDelta = new Vector2(580, 120);
         np.anchoredPosition = new Vector2(0, -190);
@@ -155,24 +184,24 @@ public class MainMenu : MonoBehaviour
         nameText.rectTransform.offsetMin = new Vector2(70, 15);
         nameText.rectTransform.offsetMax = new Vector2(-70, -15);
 
-        leftBtn = NewArrow("Left", root, arrowLeft, "<", new Vector2(-400, -190), () => Select(selected - 1));
-        rightBtn = NewArrow("Right", root, arrowRight, ">", new Vector2(400, -190), () => Select(selected + 1));
+        leftBtn = NewArrow("Left", page, arrowLeft, "<", new Vector2(-400, -190), () => Select(selected - 1));
+        rightBtn = NewArrow("Right", page, arrowRight, ">", new Vector2(400, -190), () => Select(selected + 1));
 
         // ---- difficulty (above the bottom zone)
-        TMP_Text dl = NewLabel("DiffLabel", root, "DIFFICULTY", 44, Color.white);
+        TMP_Text dl = NewLabel("DiffLabel", page, "DIFFICULTY", 44, Color.white);
         dl.rectTransform.anchorMin = dl.rectTransform.anchorMax = new Vector2(0.5f, 0f);
         dl.rectTransform.sizeDelta = new Vector2(500, 70);
-        dl.rectTransform.anchoredPosition = new Vector2(0, 625);
+        dl.rectTransform.anchoredPosition = new Vector2(0, 565);
         string[] names = { "EASY", "NORMAL", "HARD" };
         Sprite[] diffSprites = { btnEasy, btnNormal, btnHard };
         Color[] diffFallback = { new Color(0.25f, 0.65f, 0.25f), new Color(0.9f, 0.5f, 0.1f), new Color(0.8f, 0.2f, 0.2f) };
         for (int i = 0; i < 3; i++)
         {
             int idx = i;
-            RectTransform rt = NewRect("Diff" + i, root);
+            RectTransform rt = NewRect("Diff" + i, page);
             rt.anchorMin = rt.anchorMax = new Vector2(0.5f, 0f);
             rt.sizeDelta = new Vector2(300, 162);
-            rt.anchoredPosition = new Vector2((i - 1) * 320, 500);
+            rt.anchoredPosition = new Vector2((i - 1) * 320, 470);
             Image img = rt.gameObject.AddComponent<Image>();
             img.preserveAspect = true;
             Skin(img, diffSprites[i], diffFallback[i]);
@@ -187,11 +216,11 @@ public class MainMenu : MonoBehaviour
         SetDifficulty(DifficultySelection.Current);
 
         // ---- PLAY (bottom-right, hero stands on the left)
-        RectTransform play = NewRect("Play", root);
+        RectTransform play = NewRect("Play", page);
         play.anchorMin = play.anchorMax = new Vector2(1, 0);
         play.pivot = new Vector2(1, 0);
-        play.sizeDelta = new Vector2(620, 190);
-        play.anchoredPosition = new Vector2(-40, 70);
+        play.sizeDelta = new Vector2(560, 170);
+        play.anchoredPosition = new Vector2(-40, 30);
         Image playImg = play.gameObject.AddComponent<Image>();
         playImg.preserveAspect = true;
         Skin(playImg, btnPlay, new Color(0.9f, 0.5f, 0.1f, 1f));
@@ -201,6 +230,14 @@ public class MainMenu : MonoBehaviour
         TMP_Text pt = NewLabel("Label", play, "PLAY", 90, Color.white);
         Stretch(pt.rectTransform);
 
+        if (hasDeck) BuildDeckUI(root, tabH);   // deck page + bottom tabs
+
+        // click sound on every button (also the ones on the hidden deck page)
+        sfx = gameObject.AddComponent<AudioSource>();
+        sfx.playOnAwake = false;
+        foreach (Button b in FindObjectsByType<Button>(FindObjectsInactive.Include, FindObjectsSortMode.None))
+            b.onClick.AddListener(PlayClick);
+
         carouselX = -selected * cardSpacing;
         ApplyArena(selected, true);
     }
@@ -208,6 +245,8 @@ public class MainMenu : MonoBehaviour
     private void Update()
     {
         if (arenas.Count == 0 || carousel == null) return;
+
+        if (currentTab != 0) return;   // deck tab: only the deck page is active
 
         if (Keyboard.current != null)
         {
@@ -276,9 +315,23 @@ public class MainMenu : MonoBehaviour
         sparkCount = Mathf.Min(a.sparkleCount > 0 ? a.sparkleCount : 12, MaxSparkles);
     }
 
+    private void PlayClick()
+    {
+        if (clickClip != null && sfx != null) sfx.PlayOneShot(clickClip, clickVolume);
+    }
+
     private void Play()
     {
+        if (starting) return;
+        starting = true;
         ArenaSelection.Current = arenas[selected];
+        StartCoroutine(LoadGameAfterClick());
+    }
+
+    // small delay so the click sound is not cut off by the scene change
+    private IEnumerator LoadGameAfterClick()
+    {
+        yield return new WaitForSecondsRealtime(clickClip != null ? 0.18f : 0f);
         SceneManager.LoadScene(gameScene);
     }
 
@@ -335,6 +388,172 @@ public class MainMenu : MonoBehaviour
             }
         t.Apply();
         return Sprite.Create(t, new Rect(0, 0, n, n), new Vector2(0.5f, 0.5f), 100f);
+    }
+
+    // ---------------- deck page + tabs ----------------
+
+    private void BuildDeckUI(RectTransform root, float tabH)
+    {
+        DeckSelection.Load(allCards);
+        if (!DeckSelection.IsValid) DeckSelection.Cards = allCards.GetRange(0, DeckSelection.DeckSize);
+        picked.Clear();
+        picked.AddRange(DeckSelection.Cards);
+
+        // deck page (same area as the battle page)
+        RectTransform panel = NewRect("DeckPage", root);
+        panel.anchorMin = Vector2.zero; panel.anchorMax = Vector2.one;
+        panel.offsetMin = new Vector2(0, tabH); panel.offsetMax = Vector2.zero;
+        Image dim = panel.gameObject.AddComponent<Image>();
+        dim.color = new Color(0.03f, 0.04f, 0.1f, 0.9f);
+        deckPanel = panel.gameObject;
+
+        TMP_Text title = NewLabel("DeckTitle", panel, "YOUR DECK", 90, Gold);
+        PlaceTop(title.rectTransform, -110, 140);
+        deckCounter = NewLabel("DeckCounter", panel, "", 46, Color.white);
+        PlaceTop(deckCounter.rectTransform, -220, 80);
+
+        for (int i = 0; i < allCards.Count; i++)
+        {
+            int index = i;
+            CardData card = allCards[i];
+            int col = i % 3, row = i / 3;   // up to 9 cards fit (3 x 3)
+
+            RectTransform tile = NewRect("Tile" + i, panel);
+            tile.anchorMin = tile.anchorMax = new Vector2(0.5f, 0.5f);
+            tile.sizeDelta = new Vector2(290, 360);
+            tile.anchoredPosition = new Vector2((col - 1) * 320, 400 - row * 390);
+            tileGroups.Add(tile.gameObject.AddComponent<CanvasGroup>());
+
+            Image border = NewImage("Border", tile, Color.clear);
+            border.raycastTarget = false;
+            border.rectTransform.anchorMin = Vector2.zero; border.rectTransform.anchorMax = Vector2.one;
+            border.rectTransform.offsetMin = new Vector2(-8, -8); border.rectTransform.offsetMax = new Vector2(8, 8);
+            tileBorders.Add(border);
+
+            Image bg = NewImage("Bg", tile, new Color(0.12f, 0.14f, 0.24f, 1f));
+            Stretch(bg.rectTransform);
+            Button b = tile.gameObject.AddComponent<Button>();
+            b.targetGraphic = bg;
+            b.transition = Selectable.Transition.None;
+            b.onClick.AddListener(() => ToggleCard(index));
+
+            Image icon = NewImage("Icon", tile, Color.white);
+            icon.raycastTarget = false;
+            icon.preserveAspect = true;
+            icon.sprite = card.icon;
+            icon.enabled = card.icon != null;
+            SetAnchors(icon.rectTransform, new Vector2(0.08f, 0.38f), new Vector2(0.92f, 0.96f));
+
+            TMP_Text nm = NewLabel("Name", tile, card.displayName, 40, Color.white);
+            FitText(nm, 22, 40);
+            SetAnchors(nm.rectTransform, new Vector2(0.02f, 0.2f), new Vector2(0.98f, 0.38f));
+
+            string kind = card.type == CardType.Spell ? "SPELL" : "TROOP";
+            TMP_Text info = NewLabel("Info", tile, "<color=#FFD35A>" + card.cost + " \u25CF</color>  <size=70%>" + kind + "</size>", 34, Color.white);
+            SetAnchors(info.rectTransform, new Vector2(0.02f, 0.02f), new Vector2(0.98f, 0.2f));
+        }
+
+        // bottom tab bar (always visible)
+        RectTransform bar = NewRect("TabBar", root);
+        bar.anchorMin = new Vector2(0, 0); bar.anchorMax = new Vector2(1, 0);
+        bar.pivot = new Vector2(0.5f, 0);
+        bar.sizeDelta = new Vector2(0, tabH);
+        bar.anchoredPosition = Vector2.zero;
+        Image barBg = bar.gameObject.AddComponent<Image>();
+        barBg.color = new Color(0.04f, 0.05f, 0.1f, 0.97f);
+
+        string[] tabNames = { "BATTLE", "DECK" };
+        for (int i = 0; i < 2; i++)
+        {
+            int idx = i;
+            RectTransform t = NewRect("Tab" + i, bar);
+            t.anchorMin = t.anchorMax = new Vector2(0.5f, 0.5f);
+            t.sizeDelta = new Vector2(480, 112);
+            t.anchoredPosition = new Vector2((i == 0 ? -250 : 250), 0);
+            Image ti = t.gameObject.AddComponent<Image>();
+            ti.preserveAspect = true;
+            Skin(ti, namePlate, new Color(0.15f, 0.15f, 0.3f, 1f));
+            Button tb = t.gameObject.AddComponent<Button>();
+            tb.targetGraphic = ti;
+            tb.transition = Selectable.Transition.None;
+            tb.onClick.AddListener(() => ShowTab(idx));
+            TMP_Text tt = NewLabel("Label", t, tabNames[i], 54, Color.white);
+            Stretch(tt.rectTransform);
+            tabImgs.Add(ti);
+            tabTexts.Add(tt);
+        }
+
+        RefreshDeckUI();
+        deckPanel.SetActive(false);   // start on the BATTLE tab
+        UpdateTabLook();
+    }
+
+    private void ShowTab(int tab)
+    {
+        if (tab == currentTab && battlePage.activeSelf == (tab == 0)) { UpdateTabLook(); return; }
+
+        // leaving the deck needs exactly 6 cards
+        if (currentTab == 1 && tab == 0 && picked.Count != DeckSelection.DeckSize)
+        {
+            deckCounter.text = "CHOOSE EXACTLY " + DeckSelection.DeckSize + " CARDS FIRST";
+            deckCounter.color = new Color(1f, 0.4f, 0.3f);
+            return;
+        }
+
+        currentTab = tab;
+        battlePage.SetActive(tab == 0);
+        deckPanel.SetActive(tab == 1);
+        UpdateTabLook();
+    }
+
+    private void UpdateTabLook()
+    {
+        for (int i = 0; i < tabImgs.Count; i++)
+        {
+            bool on = i == currentTab;
+            tabImgs[i].color = on ? Color.white : Dim;
+            tabTexts[i].color = on ? Gold : new Color(0.75f, 0.75f, 0.75f, 1f);
+        }
+    }
+
+    private void ToggleCard(int index)
+    {
+        CardData card = allCards[index];
+        bool full = false;
+        if (picked.Contains(card)) picked.Remove(card);
+        else if (picked.Count < DeckSelection.DeckSize) picked.Add(card);
+        else full = true;
+
+        RefreshDeckUI();
+        if (picked.Count == DeckSelection.DeckSize)   // a valid deck is saved right away
+        {
+            DeckSelection.Cards = new List<CardData>(picked);
+            DeckSelection.Save();
+        }
+        if (full)
+        {
+            deckCounter.text = "DECK IS FULL - TAP A CARD TO REMOVE IT";
+            deckCounter.color = new Color(1f, 0.55f, 0.2f);
+        }
+    }
+
+    private void RefreshDeckUI()
+    {
+        for (int i = 0; i < allCards.Count; i++)
+        {
+            bool on = picked.Contains(allCards[i]);
+            tileBorders[i].color = on ? Gold : Color.clear;
+            tileGroups[i].alpha = on ? 1f : 0.5f;
+        }
+        bool ready = picked.Count == DeckSelection.DeckSize;
+        deckCounter.text = "PICK " + DeckSelection.DeckSize + " CARDS:  " + picked.Count + " / " + DeckSelection.DeckSize;
+        deckCounter.color = ready ? new Color(0.5f, 1f, 0.5f) : Color.white;
+    }
+
+    private static void SetAnchors(RectTransform rt, Vector2 min, Vector2 max)
+    {
+        rt.anchorMin = min; rt.anchorMax = max;
+        rt.offsetMin = Vector2.zero; rt.offsetMax = Vector2.zero;
     }
 
     // Use the sprite if it is assigned, otherwise a plain color

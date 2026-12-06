@@ -5,6 +5,7 @@ using UnityEngine;
 public class CardSystem : MonoBehaviour
 {
     [SerializeField] private List<CardData> deck = new List<CardData>();
+    [SerializeField] private bool useSelectedDeck;
 
     private readonly List<CardData> hand = new List<CardData>();
     private readonly Queue<CardData> queue = new Queue<CardData>();
@@ -14,6 +15,9 @@ public class CardSystem : MonoBehaviour
 
     private void Awake()
     {
+        if (useSelectedDeck && DeckSelection.IsValid)
+            deck = new List<CardData>(DeckSelection.Cards);
+
         if (deck.Count != 6)
             Debug.LogError("Колода має містити рівно 6 карт!", this);
 

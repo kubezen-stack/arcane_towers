@@ -1283,6 +1283,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: bd08a36a2af9b4ddb9463b513cb101f4, type: 2}
   - {fileID: 11400000, guid: 2093ad3d35ef745c095b2d2b4329aea3, type: 2}
   - {fileID: 11400000, guid: e4dda3c9af0da4a5e8b96f190b0aaffa, type: 2}
+  useSelectedDeck: 1
 --- !u!114 &348028877
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6787,6 +6788,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 348009222205b40778a14ffb5d62d396, type: 2}
   - {fileID: 11400000, guid: c008ec84715324e8bbef1202bd4652b8, type: 2}
   - {fileID: 11400000, guid: e4dda3c9af0da4a5e8b96f190b0aaffa, type: 2}
+  useSelectedDeck: 0
 --- !u!114 &1696175197
 MonoBehaviour:
   m_ObjectHideFlags: 0
