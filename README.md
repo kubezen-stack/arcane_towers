@@ -18,8 +18,6 @@
 2. Відкрийте сцену `Assets/Scenes/MainMenu` і натисніть Play.
 3. Оберіть арену та складність, натисніть PLAY.
 
-[Якщо є збірка: запустіть `Build/ArcaneTowers.app` (або .exe).]
-
 ## Керування
 
 - Виберіть карту в нижній панелі (клік по ній). Підпис NEXT показує наступну карту.
@@ -97,7 +95,7 @@
 **Музика**
 
 - "Winning Loop": nakaradaalexander, https://pixabay.com/sound-effects/musical-winning-loop-228639/ (Pixabay Content License). Фонова музика в циклі.
-- Трек останньої хвилини: [назва, автор, посилання на Pixabay].
+- Трек останньої хвилини: "battle-march action loop", haydensayshi123 (Freesound) / freesound_community, https://pixabay.com/sound-effects/musical-battle-march-action-loop-6935/ (Pixabay Content License).
 
 **Звукові ефекти**
 
@@ -119,4 +117,4 @@
 
 ## Автор
 
-[Романюк Максим], [група:ІПЗ-33].
+[Романюк Максим], [група:ІПЗ-33]
