@@ -20,6 +20,7 @@ public class AIController : MonoBehaviour
     private float healMin = 1.5f;        // мінімальна «цінність» для Heal
     private float defendChance = 0.5f;   // як часто ставить війська на лінію, де тиснуть вороги
     private float timer;
+    private bool wantSpell;             // є вигідна ціль для заклинання, але бракує енергії
 
     private void Start()
     {
@@ -54,7 +55,12 @@ public class AIController : MonoBehaviour
     private void Think()
     {
         // 1) заклинання, якщо є вигідна ціль
-        if (Random.value < spellChance && TryCastSpell()) return;
+        bool considerSpell = Random.value < spellChance;
+        if (considerSpell && TryCastSpell()) return;
+
+        // є ціль, але не вистачає енергії: не витрачаємо її на війська, накопичуємо під заклинання
+        // (інакше енергія ніколи не доходить до 4 і Fireball не кидається)
+        if (considerSpell && wantSpell && energy.Current < energy.Max - 1f) return;
 
         // 2) війська
         var options = new List<int>();
@@ -99,7 +105,7 @@ public class AIController : MonoBehaviour
     // ---------- заклинання ----------
     private bool TryCastSpell()
     {
-
+        wantSpell = false;
         int bestIndex = -1;
         Vector2 bestPoint = Vector2.zero;
         float bestScore = 0f;
@@ -107,7 +113,7 @@ public class AIController : MonoBehaviour
         for (int i = 0; i < cards.Hand.Count; i++)
         {
             CardData c = cards.Hand[i];
-            if (c.type != CardType.Spell || energy.Current < c.cost) continue;
+            if (c.type != CardType.Spell) continue;
 
             Vector2 point;
             float score = c.effect == SpellEffect.Damage
@@ -115,7 +121,9 @@ public class AIController : MonoBehaviour
                 : BestHealPoint(c, out point);
 
             float min = c.effect == SpellEffect.Damage ? fireballMin : healMin;
-            if (score >= min && score > bestScore)
+            if (score < min) continue;
+            if (energy.Current < c.cost) { wantSpell = true; continue; }   // ціль є, енергії ще нема
+            if (score > bestScore)
             {
                 bestScore = score; bestIndex = i; bestPoint = point;
             }
